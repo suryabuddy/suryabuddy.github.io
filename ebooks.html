@@ -29,76 +29,28 @@
 <p>💬 पेमेंट प्रूफ चैट सपोर्ट पर शेयर करें, वहीं से कूपन मिलेगा / Share payment proof on Chat Support to get coupon.</p>
 <p>🔓 कोड अप्लाई करते ही बुक खुल जाएगी / Book will open after applying code.</p>
 </div>
+<div class="wrap">
+<div class="grid">
 
-<div class="wrap"><div class="grid" id="grid"></div></div>
-
-<script>
-// ========= EK HI BAAR KEY DAALO, SAB BOOKS PE CHALEGI =========
-const RAZORPAY_KEY = "rzp_live_YOUR_KEY_YAHAN_DAALO"; 
-// =============================================================
-
-const books = [
-  { title: "YouTube Full Course", meta: "YouTube • Zero to Monetization", img: "youtube.jpeg", pdf: "youtube full course ebook.pdf", price: 9, old: 199 },
-  { title: "Computer Shortcut Keys", meta: "Computer • 500+ Shortcuts", img: "computer.jpeg", pdf: "computer shortcut key.pdf", price: 9, old: 99 },
-  { title: "English Speaking Course", meta: "Spoken English • Hindi", img: "spoken.jpeg", pdf: "spoken.pdf", price: 19, old: 149 },
-  { title: "Hanuman Chalisa PDF", meta: "Bhakti • Hindi", img: "hanuman.jpeg", pdf: "han chalisa.pdf", price: 9, old: 49 },
-];
-
-function render(){
-  document.getElementById('grid').innerHTML = books.map((b,i)=>`
-  <div class="card">
-    <div class="cover"><img src="${b.img}" onerror="this.src='https://via.placeholder.com/300x180?text=${b.title}'"></div>
-    <div class="info">
-      <h3>${b.title}</h3><div class="meta">${b.meta}</div>
-      <div class="price">₹${b.price} <s>₹${b.old}</s></div>
-      <div class="btns">
-        <button class="btn view" onclick="document.getElementById('qr-${i}').style.display='block'">View</button>
-        <button class="btn down" onclick="pay(${i})">Buy Now</button>
-      </div>
-      <div id="qr-${i}" class="qr" style="display:none">
-        <p style="font-size:12px;font-weight:700">Pay ₹${b.price} to get Coupon</p>
-        <img src="pay-qr.png"><br>
-        <input id="cp-${i}" placeholder="Enter Coupon SURYA${i}9" style="width:100%;padding:8px;border-radius:8px;border:1px solid #ddd;text-align:center;text-transform:uppercase;margin-top:8px">
-        <button onclick="unlock(${i})" style="width:100%;background:#16a34a;color:#fff;border:none;padding:8px;border-radius:8px;font-weight:800;margin-top:6px">Unlock PDF</button>
-        <p id="msg-${i}" style="font-size:11px;font-weight:700;margin-top:4px"></p>
-      </div>
+<!-- RSCIT BOOK -->
+<div class="card" style="border:2px solid #FFCC00;">
+  <div class="cover">
+    <img src="ebook coverpage rscit.jpeg">
+  </div>
+  <div class="info">
+    <h3>RSCIT CRASH COURSE - ONLY 21</h3>
+    <div class="meta">Isse Fast Kuch Nahi! | 230+ Slides</div>
+    <div class="price">₹21 <s>₹99</s></div>
+    <div style="font-size:11px;color:#15803d;font-weight:700;margin-bottom:8px;">Original price ₹99 lekin aapko ₹21 mein milega</div>
+    <div class="btns">
+      <a href="https://rzp.io/rzp/bjHtq6G" target="_blank" class="btn down">Buy Now @ ₹21</a>
+      <a href="RSCIT EBOOK.pdf" target="_blank" class="btn view">Demo</a>
     </div>
-  </div>`).join('');
-}
+  </div>
+</div>
 
-function pay(i){
-  let b = books[i];
-  if(RAZORPAY_KEY.includes("YOUR_KEY")){
-    alert("Pehle Code me apni Razorpay Key daalo! Abhi demo me khul raha hai.");
-    document.getElementById(`qr-${i}`).style.display='block';
-    return;
-  }
-  var options = {
-    "key": RAZORPAY_KEY,
-    "amount": b.price*100,
-    "currency": "INR",
-    "name": "SuryaBuddy eBooks",
-    "description": b.title,
-    "handler": function(res){
-      alert("Payment Success! ID: "+res.razorpay_payment_id+" | Coupon: SURYA"+i+"9");
-      document.getElementById(`qr-${i}`).style.display='block';
-    },
-    "theme": { "color": "#b91c1c" }
-  };
-  new Razorpay(options).open();
-}
-
-function unlock(i){
-  let code = document.getElementById(`cp-${i}`).value.toUpperCase().trim();
-  let msg = document.getElementById(`msg-${i}`);
-  if(code==`SURYA${i}9` || code=="SURYA9"){
-    msg.style.color="green"; msg.innerHTML="✅ Opening PDF...";
-    window.open(books[i].pdf,'_blank');
-  }else{
-    msg.style.color="red"; msg.innerHTML="❌ Wrong Coupon! Buy karke coupon lo.";
-  }
-}
-render();
-</script>
+</div>
+</div>
+<!-- NAYI BOOK YAHAN ADD KARNA -->
 </body>
 </html>

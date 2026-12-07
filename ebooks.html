@@ -1,74 +1,168 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html>
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>eBook Library - Study helpline</title>
-<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eBook Store - Surya Buddy</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui;background:#f9fafb}
-.top{background:#b91c1c;color:#fff;padding:35px 20px 28px}
-.top h1{max-width:1100px;margin:auto;font-size:26px}.top p{max-width:1100px;margin:8px auto 0;color:#fecaca;font-size:14px}
-.wrap{max-width:1100px;margin:auto;padding:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;align-items:start}
-.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e5e7eb;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
-.cover{height:170px;overflow:hidden;background:#f3f4f6;display:flex;align-items:center;justify-content:center}
-.cover img{width:100%;height:100%;object-fit:cover}
-.info{padding:14px}.info h3{font-size:15px;margin-bottom:4px}.meta{font-size:11px;color:#6b7280;background:#f3f4f6;padding:3px 8px;border-radius:12px;display:inline-block;margin-bottom:8px}
-.price{font-weight:800;font-size:15px;margin:8px 0}.price s{font-weight:400;color:#9ca3af;font-size:11px;margin-left:4px}
-.btns{display:flex;gap:8px}.btn{flex:1;padding:8px;border-radius:18px;font-size:12px;font-weight:700;text-align:center;text-decoration:none;border:1px solid #b91c1c;cursor:pointer}
-.view{background:#fff;color:#b91c1c}.down{background:#b91c1c;color:#fff}
-.home{position:fixed;top:12px;left:12px;background:#fff;color:#b91c1c;padding:6px 14px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:800;z-index:10;box-shadow:0 2px 6px rgba(0,0,0,0.2)}
-.qr{margin-top:10px;padding:10px;background:#f9fafc;border:1px dashed #ccc;border-radius:10px;text-align:center}
-.qr img{width:120px;background:#fff;padding:4px;border-radius:8px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{background:#f1f5f9;padding:15px}
+.topbar{background:white;border-radius:14px;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,0.06);max-width:1250px;margin:0 auto 20px auto}
+.topbar h1{font-size:28px;color:#1a2340}
+.search-box input{padding:10px 15px;border:1px solid #ccc;border-radius:8px;width:300px}
+.wrap{max-width:1250px;margin:0 auto}
+.wrap h2{font-size:34px;color:#1a2340}
+.sub{color:#555;margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.card{background:white;border-radius:12px;padding:0;overflow:hidden;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,0.08);border:2px solid #FFCC00 !important;}
+.cover{height:180px;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:contain;display:block;background:white}
+.info{padding:10px}
+.info h3{font-size:13px;height:32px;overflow:hidden;margin-bottom:4px}
+.meta{font-size:11px;color:#666;margin-bottom:4px;height:14px;overflow:hidden}
+.price{color:#15803d;font-weight:800;font-size:16px;margin:4px 0}
+.price s{color:#888;font-size:11px}
+.btn{display:block;background:#e30613;color:white;padding:7px;border-radius:6px;text-decoration:none;font-weight:700;font-size:12px;margin-top:6px}
+.down{width:100%}
+.footer{text-align:center;color:#666;font-size:13px;margin-top:20px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.topbar{flex-direction:column;gap:10px}.search-box input{width:100%}}
 </style>
 </head>
 <body>
-<a href="index.html" class="home">← Home</a>
-<div class="top"><h1>eBook Library - All Our e-Books</h1>
-<p>📌 महत्वपूर्ण सूचना / Important Note : किताब खरीदने पर कूपन कोड मिलेगा / You will get a Coupon Code after purchase.</p>
-<p>💬 पेमेंट प्रूफ चैट सपोर्ट पर शेयर करें, वहीं से कूपन मिलेगा / Share payment proof on Chat Support to get coupon.</p>
-<p>🔓 कोड अप्लाई करते ही बुक खुल जाएगी / Book will open after applying code.</p>
+
+<div class="topbar">
+<h1>📖 eBook Store</h1>
+<div class="search-box"><input type="text" id="search" placeholder="Search for eBooks..." onkeyup="searchBooks()"></div>
 </div>
+
 <div class="wrap">
-<div class="grid">
+<h2>Our eBooks</h2>
+<p class="sub">Explore 10 eBooks • Instant Download • Affordable Learning</p>
+
+<div class="grid" id="grid">
 
 <!-- RSCIT BOOK -->
 <div class="card" style="border:2px solid #FFCC00;">
-  <div class="cover"style="height:280px;overflow:hidden;">
-    <img src="ebook coverpage rscit.jpeg" style="width:100%;height:auto;object-fit:contain;display:block:">
+  <div class="cover" style="height:180px;overflow:hidden;">
+    <img src="ebook%20coverpage%20rscit.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
   </div>
   <div class="info">
     <h3>RSCIT CRASH COURSE - ONLY 21</h3>
-    <div class="meta">Isse Fast Kuch Nahi! | 230+ Slides</div>
-    <div class="price">₹21 <s>₹99</s></div>
+    <div class="meta">Isse Fast Kuch Nahi | 230+ Slides</div>
+    <div class="price">₹21 <s>₹99</s>/</div>
     <div style="font-size:11px;color:#15803d;font-weight:700;margin-bottom:8px;">Original price ₹99 lekin aapko ₹21 mein milega</div>
     <div class="btns">
       <a href="https://rzp.io/rzp/bjHlq6G" target="_blank" class="btn down">Buy Now @ ₹21</a>
-      
+    </div>
+  </div>
+</div>
+
+<!-- ENGLISH BOOK -->
+<div class="card" style="border:2px solid #FFCC00;">
+  <div class="cover" style="height:180px;overflow:hidden;">
+    <img src="english.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+  </div>
+  <div class="info">
+    <h3>ENGLISH SPOKEN 260</h3>
+    <div class="meta">Daily Use English | 260 Pages</div>
+    <div class="price">₹10 <s>₹99</s>/</div>
+    <div style="font-size:11px;color:#15803d;font-weight:700;margin-bottom:8px;">Original price ₹99 lekin aapko ₹10 mein milega</div>
+    <div class="btns">
+      <a href="https://rzp.io/rzp/YOUR_ENGLISH_LINK" target="_blank" class="btn down">Buy Now @ ₹10</a>
+    </div>
+  </div>
+</div>
+
+<!-- MATH BOOK -->
+<div class="card" style="border:2px solid #FFCC00;">
+  <div class="cover" style="height:180px;overflow:hidden;">
+    <img src="maths.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+  </div>
+  <div class="info">
+    <h3>MATH 2 - 20 TABLE TRICK</h3>
+    <div class="meta">Fast Calculation Trick</div>
+    <div class="price">₹21 <s>₹99</s>/</div>
+    <div class="btns">
+      <a href="#" target="_blank" class="btn down">Buy Now @ ₹21</a>
+    </div>
+  </div>
+</div>
+
+<!-- COMPUTER BOOK -->
+<div class="card" style="border:2px solid #FFCC00;">
+  <div class="cover" style="height:180px;overflow:hidden;">
+    <img src="demo.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+  </div>
+  <div class="info">
+    <h3>COMPUTER SHORTCUT KEYS</h3>
+    <div class="meta">1000+ Shortcuts</div>
+    <div class="price">₹21 <s>₹99</s>/</div>
+    <div class="btns">
+      <a href="#" target="_blank" class="btn down">Buy Now @ ₹21</a>
+    </div>
+  </div>
+</div>
+
+<!-- HANUMAN CHALISA -->
+<div class="card" style="border:2px solid #FFCC00;">
+  <div class="cover" style="height:180px;overflow:hidden;">
+    <img src="photo.jpg" style="width:100%;height:100%;object-fit:contain;display:block;">
+  </div>
+  <div class="info">
+    <h3>HANUMAN CHALISA PDF</h3>
+    <div class="meta">With Meaning</div>
+    <div class="price">₹11 <s>₹49</s>/</div>
+    <div class="btns">
+      <a href="#" target="_blank" class="btn down">Buy Now @ ₹11</a>
+    </div>
+  </div>
+</div>
+
+<!-- HISTORY -->
+<div class="card" style="border:2px solid #FFCC00;">
+  <div class="cover" style="height:180px;overflow:hidden;">
+    <img src="history.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+  </div>
+  <div class="info">
+    <h3>HISTORY NOTES</h3>
+    <div class="meta">Complete History</div>
+    <div class="price">₹21 <s>₹99</s>/</div>
+    <div class="btns">
+      <a href="#" target="_blank" class="btn down">Buy Now @ ₹21</a>
+    </div>
+  </div>
+</div>
+
+<!-- YOUTUBE EBOOK -->
+<div class="card" style="border:2px solid #FFCC00;">
+  <div class="cover" style="height:180px;overflow:hidden;">
+    <img src="chalisalock.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+  </div>
+  <div class="info">
+    <h3>YOUTUBE FULL COURSE EBOOK</h3>
+    <div class="meta">Grow Channel Fast</div>
+    <div class="price">₹21 <s>₹199</s>/</div>
+    <div class="btns">
+      <a href="#" target="_blank" class="btn down">Buy Now @ ₹21</a>
     </div>
   </div>
 </div>
 
 </div>
+<div class="footer" id="footer">Showing 7 of 7 eBooks • Page 1 of 1</div>
 </div>
-<!-- NAYI BOOK YAHAN ADD KARNA -->
-  <!-- ENGLISH BOOK -->
-<div class="card" style="border:2px solid #FFCC00;">
-  <div class="cover"style="height:280px;overflow:hidden;">
 
-<a href="English%20spoken.pdf" target="_blank">
-<img src="english.jpeg" style="width:100%;height:auto;object-fit:contain;display:block;cursor:pointer;">
-</a>
-</div>
-<div class="info">
-<h3>ENGLISH SPOKEN IN DAILY LIFE</h3>
-<div class="meta">260 Words | 29 Pages</div>
-<div class="price">₹10 <s>₹99</s></div>
-<div style="font-size:11px;color:#15803d;font-weight:700;margin-bottom:8px;">Original price ₹99 lekin aapko ₹10 mein milega</div>
-<div class="btns">
-<a href="https://rzp.io/rzp/EGg2dPv" target="_blank" class="btn down">Buy Now @ ₹10</a>
-</div>
-</div>
-</div>
+<script>
+function searchBooks(){
+let q=document.getElementById('search').value.toLowerCase();
+let count=0;
+document.querySelectorAll('.card').forEach(c=>{
+let t=c.innerText.toLowerCase();
+let show=t.includes(q);
+c.style.display=show?'block':'none';
+if(show) count++;
+});
+document.getElementById('footer').innerText=`Showing ${count} of 7 eBooks • Page 1 of 1`;
+}
+</script>
 </body>
 </html>

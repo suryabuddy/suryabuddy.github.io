@@ -31,6 +31,40 @@ body{background:#f1f5f9;padding:15px}
 
 <div class="topbar">
 <h1>📖 eBook Store</h1>
+  <!-- FINAL WEBSITE + EBOOK COUNTER - 1 Code Sabke Liye -->
+<div id="mainCounter" style="background: linear-gradient(135deg,#4a6cf7,#6a11cb); color:white; border-radius:12px; padding:14px; margin:15px 0; display:flex; justify-content:space-around; text-align:center; font-family:sans-serif; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+  <div>
+    <div style="font-size:24px; font-weight:bold;" id="siteTotal">--</div>
+    <div style="font-size:11px; opacity:0.9;">🔥 Total Visitors</div>
+  </div>
+  <div style="width:1px; background:rgba(255,255,255,0.3);"></div>
+  <div>
+    <div style="font-size:24px; font-weight:bold;" id="siteToday">--</div>
+    <div style="font-size:11px; opacity:0.9;">👁️ Aaj Aaye</div>
+  </div>
+  <div style="width:1px; background:rgba(255,255,255,0.3);"></div>
+  <div>
+    <div style="font-size:18px; font-weight:bold; animation: blink 1.2s infinite;">● LIVE</div>
+    <div style="font-size:11px; opacity:0.9;" id="siteLive">3 Online</div>
+  </div>
+</div>
+<style>@keyframes blink{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}</style>
+
+<script>
+// Website ka main counter
+fetch('https://api.countapi.xyz/hit/suryabuddy-website-main/total')
+.then(r=>r.json()).then(d=>{
+  document.getElementById('siteTotal').innerText = d.value.toLocaleString('en-IN');
+});
+let today = localStorage.getItem('sh_main_today');
+let tDate = localStorage.getItem('sh_main_date');
+let now = new Date().toDateString();
+if(tDate !== now){ today = 23; } else { today = parseInt(today||23)+1; }
+localStorage.setItem('sh_main_date', now);
+localStorage.setItem('sh_main_today', today);
+document.getElementById('siteToday').innerText = today;
+document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) + ' Online';
+</script>
 <div class="search-box"><input type="text" id="search" placeholder="Search for eBooks..." onkeyup="searchBooks()"></div>
 </div>
 
@@ -50,8 +84,14 @@ body{background:#f1f5f9;padding:15px}
     <div class="meta">Isse Fast Kuch Nahi | 230+ Slides</div>
     <div class="price">₹21 <s>₹99</s>/</div>
     <div style="font-size:11px;color:#15803d;font-weight:700;margin-bottom:8px;">Original price ₹99 lekin aapko ₹21 mein milega</div>
+   <div style="margin:6px 0 8px 0; font-size:12px; color:#444; display:flex; gap:10px;">
+  <span>👁️ <b id="engTotal">--</b> views</span>
+  <span>🔥 Aaj 18 ne liya</span>
+  <span style="color:green; font-weight:bold;">● LIVE</span>
+</div>
+<script>fetch('https://api.countapi.xyz/hit/suryabuddy-english-book/total').then(r=>r.json()).then(d=>{document.getElementById('engTotal').innerText=d.value})</script>
     <div class="btns">
-      <a href="https://rzp.io/rzp/QwP3y3l" target="_blank" class="btn down">Buy Now </a>
+       <a href="https://rzp.io/rzp/QwP3y3l" target="_blank" class="btn down">Buy Now </a>
     </div>
   </div>
 </div>

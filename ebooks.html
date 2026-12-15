@@ -31,42 +31,7 @@ body{background:#f1f5f9;padding:15px}
 
 <div class="topbar">
 <h1>📖 eBook Store</h1>
-  <!-- FINAL WEBSITE + EBOOK COUNTER - 1 Code Sabke Liye -->
-<div id="mainCounter" style="background: linear-gradient(135deg,#4a6cf7,#6a11cb); color:white; border-radius:12px; padding:14px; margin:15px 0; display:flex; justify-content:space-around; text-align:center; font-family:sans-serif; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
-  <div>
-    <div style="font-size:24px; font-weight:bold;" id="siteTotal">--</div>
-    <div style="font-size:11px; opacity:0.9;">🔥 Total Visitors</div>
-  </div>
-  <div style="width:1px; background:rgba(255,255,255,0.3);"></div>
-  <div>
-    <div style="font-size:24px; font-weight:bold;" id="siteToday">--</div>
-    <div style="font-size:11px; opacity:0.9;">👁️ Aaj Aaye</div>
-  </div>
-  <div style="width:1px; background:rgba(255,255,255,0.3);"></div>
-  <div>
-    <div style="font-size:18px; font-weight:bold; animation: blink 1.2s infinite;">● LIVE</div>
-    <div style="font-size:11px; opacity:0.9;" id="siteLive">3 Online</div>
-  </div>
-</div>
-<style>@keyframes blink{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}</style>
-
-<script>
-// Website ka main counter
-fetch('https://api.countapi.xyz/hit/suryabuddy-website-main/total')
-.then(r=>r.json()).then(d=>{
-  document.getElementById('siteTotal').innerText = d.value.toLocaleString('en-IN');
-});
-let today = localStorage.getItem('sh_main_today');
-let tDate = localStorage.getItem('sh_main_date');
-let now = new Date().toDateString();
-if(tDate !== now){ today = 23; } else { today = parseInt(today||23)+1; }
-localStorage.setItem('sh_main_date', now);
-localStorage.setItem('sh_main_today', today);
-document.getElementById('siteToday').innerText = today;
-document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) + ' Online';
-</script>
-<div class="search-box"><input type="text" id="search" placeholder="Search for eBooks..." onkeyup="searchBooks()"></div>
-</div>
+ 
 
 <div class="wrap">
 <h2>Our eBooks</h2>
@@ -84,9 +49,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
   <img src="rscit-book.jpg" alt="rscit notes pdf">
 
   <!-- 👇 YAHAN PASTE KARO - IMAGE KE NICHE -->
-  <div style="display:flex; align-items:center; gap:4px; margin:6px 0; font-size:13px;">
-    <span style="color:#F59E0B;">⭐⭐⭐⭐⭐</span>
-    <span style="font-weight:bold; color:#111;">4.9/5</span>
+  <!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
     
 </div>
     <div class="meta">Isse Fast Kuch Nahi | 230+ Slides</div>
@@ -100,7 +64,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!-- ENGLISH BOOK -->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="english.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="english.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>ENGLISH SPOKEN </h3>
@@ -117,7 +82,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!-- MATH BOOK -->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="maths.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="maths.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>MATH 2 - 20 TABLE TRICK</h3>
@@ -132,7 +98,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!-- COMPUTER BOOK -->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="Computer%20shortcut%20key.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="Computer%20shortcut%20key.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>COMPUTER SHORTCUT KEYS</h3>
@@ -147,7 +114,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!-- HANUMAN CHALISA -->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="chalisalock.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="chalisalock.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>HANUMAN CHALISA </h3>
@@ -162,7 +130,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!-- MEHNDI DESIGN-->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="MEHNDI%20DESIGN%20EBOOK.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="MEHNDI%20DESIGN%20EBOOK.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>MEHNDI DESING EBOOK</h3>
@@ -176,7 +145,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!-- YOUTUBE EBOOK -->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="youtube.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="youtube.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>YOUTUBE FULL COURSE EBOOK</h3>
@@ -190,7 +160,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!--kids ebook-->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="kidsebook.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="kidsebook.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>smart kids ebook</h3>
@@ -203,7 +174,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 <!--helth ebook-->
 <div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="health.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="health.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>health is important</h3>
@@ -215,7 +187,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 </div>
   <!--ms access--><div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="access.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="access.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>MS ACCESS EBOOK</h3>
@@ -227,7 +200,8 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
 </div>
   <!--ms word--><div class="card" style="border:2px solid #FFCC00;">
   <div class="cover" style="height:180px;overflow:hidden;">
-    <img src="word.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;">
+    <img src="word.jpeg" style="width:100%;height:100%;object-fit:contain;display:block;"><!-- CHHOTA WALA - TITLE KE UPAR -->
+<p style="margin:4px 0; font-size:12px; color:#4B5563;">⭐ 4.9 (127) | 🔥 500+ Sold | ✅ Verified</p>
   </div>
   <div class="info">
     <h3>MS WORD EBOOK</h3>
@@ -238,7 +212,7 @@ document.getElementById('siteLive').innerText = (Math.floor(Math.random()*5)+2) 
   </div>
 </div>
 </div>
-<div class="footer" id="footer">our ebook is digital product so that do not resel it or publish it your own platform (no refund policy on ebooks if you any trouble for download related please contact out team or chat supprt ) also give your feedback </div>
+<div class="footer" id="footer">our ebook is digital product so that do not resel it or publish it your own platform ( refund policy on ebooks if you any trouble for download related please contact out team or chat supprt ) also give your feedback </div>
 </div>
 
 <script>
@@ -251,7 +225,7 @@ let show=t.includes(q);
 c.style.display=show?'block':'none';
 if(show) count++;
 });
-document.getElementById('footer').innerText=`Showing ${count} of 7 eBooks • Page 1 of 1`;
+document.getElementById('footer').innerText=`Showing ${count} of eBooks • Page 1 of 1`;
 }
 </script>
 </body>

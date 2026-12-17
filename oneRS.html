@@ -1,1 +1,191 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>₹1 eBook Store - Study Helpline</title>
 
+<!-- ========== STYLE SECTION START ========== -->
+<!-- Yaha se poore page ka design shuru hota hai - color, size, button ka look -->
+<style>
+* { box-sizing: border-box; }
+body{ font-family: Arial, sans-serif; margin:0; background:#f8f8f8; padding:0; }
+
+/* --- HEADER - Sabse upar wala kala box --- */
+.header{ background:#0f172a; color:#fff; padding:20px 10px; text-align:center; border-radius:0 0 18px 18px; }
+.header h1{ margin:0; font-size:24px; }
+.header p{ margin:6px 0 0; color:#facc15; font-weight:bold; font-size:14px; }
+
+/* --- NAV BUTTON SECTION - Home / All / 1RS / Computer wale button --- */
+.nav{ display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin:16px 10px; }
+.nav a{ text-decoration:none; }
+.nav button{ padding:9px 18px; border-radius:20px; border:1px solid #ddd; background:#fff; font-weight:700; cursor:pointer; font-size:14px; }
+.nav button.active{ background:#e11d48; color:#fff; border-color:#e11d48; }
+
+/* --- TITLE SECTION - ₹1 Store likha hua --- */
+.title-box{ text-align:center; padding:0 12px; }
+.title-box h2{ margin:5px 0; font-size:22px; }
+.title-box p{ color:#666; font-size:14px; margin:0 0 15px; }
+
+/* --- EBOOK GRID SECTION - Saari books ka jaal (2-2 karke) --- */
+.grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; padding:0 12px; }
+
+/* --- SINGLE BOOK CARD - Ek book ka dabba --- */
+.card{ background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.08); text-align:center; padding-bottom:12px; }
+.card img{ width:100%; height:155px; object-fit:cover; }
+.card h3{ font-size:15px; margin:10px 5px 2px; min-height:36px; }
+.stars{ color:#f59e0b; font-size:13px; }
+.price{ color:#e11d48; font-weight:bold; margin:4px 0; }
+.price s{ color:#999; font-weight:normal; font-size:13px; }
+
+/* --- BUY NOW BUTTON - Har book ke neeche wala laal button --- */
+.buy{ display:block; background:#e11d48; color:#fff; text-decoration:none; padding:9px; margin:10px; border-radius:20px; font-weight:bold; font-size:14px; }
+
+/* --- ALL EBOOKS BUTTON - Neeche wala bada button jo ebooks.html pe le jayega --- */
+.all-btn{ display:block; text-align:center; background:#0f172a; color:#fff; text-decoration:none; padding:14px; border-radius:25px; margin:22px 12px 10px; font-weight:bold; }
+
+/* --- FOOTER SECTION - Sabse neeche wala box --- */
+.footer{ background:#0f172a; color:#fff; text-align:center; padding:22px 12px; margin-top:20px; }
+.footer h3{ margin:0 0 8px; color:#facc15; }
+.footer p{ margin:4px 0; font-size:13px; color:#cbd5e1; }
+.footer a{ color:#fff; text-decoration:none; font-weight:bold; }
+.footer-btn{ display:inline-block; background:#e11d48; color:#fff; padding:10px 20px; border-radius:20px; text-decoration:none; font-weight:bold; margin-top:12px; }
+.copy{ font-size:12px; color:#94a3b8; margin-top:15px; }
+</style>
+<!-- ========== STYLE SECTION END ========== -->
+</head>
+<body>
+
+<!-- ========== 1. HEADER SECTION START ========== -->
+<!-- Ye sabse upar Study Helpline wala box hai -->
+<div class="header">
+  <h1>📚 Study Helpline</h1>
+  <p>🔥 Sab Kuch Sirf ₹1 Me 🔥</p>
+</div>
+<!-- ========== 1. HEADER SECTION END ========== -->
+
+<!-- ========== 2. BUTTON / NAV SECTION START ========== -->
+<!-- Ye 4 button hai - Click karte hi alag-alag page khulega -->
+<div class="nav">
+  <!-- Home button - index.html pe jayega -->
+  <a href="index.html"><button>🏠 Home</button></a>
+
+  <!-- All eBooks button - ebooks.html pe jayega -->
+  <a href="ebooks.html"><button>📚 All eBooks</button></a>
+
+  <!-- ₹1 Store button - Isi page pe hai, isliye active (laal) hai -->
+  <a href="oneRS.html"><button class="active">₹1 Store</button></a>
+
+  <!-- Computer button - computer.html pe jayega -->
+  <a href="computer.html"><button>💻 Computer</button></a>
+</div>
+<!-- ========== 2. BUTTON / NAV SECTION END ========== -->
+
+<!-- ========== 3. TITLE SECTION START ========== -->
+<!-- ₹1 Store ka naam aur chhota sa line -->
+<div class="title-box">
+  <h2>₹1 eBook Store</h2>
+  <p>Har Book Sirf ₹1 /- Me - Jo pasand aaye Buy Now dabao</p>
+</div>
+<!-- ========== 3. TITLE SECTION END ========== -->
+
+<!-- ========== 4. EBOOK SECTION START ========== -->
+<!-- Yaha se saari ₹1 wali books shuru hoti hai -->
+<div class="grid">
+
+  <!-- --- BOOK 1 - PowerPoint --- -->
+  <div class="card">
+    <img src="7image1.jpeg" alt="PowerPoint Book">
+    <h3>MS PowerPoint Sampurna Guide</h3>
+    <div class="stars">⭐ 4.9 (1,245)</div>
+    <div class="price">₹1/- <s>₹99/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+  <!-- --- BOOK 2 - RSCIT --- -->
+  <div class="card">
+    <img src="7image2.jpeg" alt="RSCIT Book">
+    <h3>RSCIT Sampurna Guide</h3>
+    <div class="stars">⭐ 4.8 (2,340)</div>
+    <div class="price">₹1/- <s>₹99/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+  <!-- --- BOOK 3 - English Spoken --- -->
+  <div class="card">
+    <img src="7image3.jpeg" alt="English Book">
+    <h3>English Spoken Course</h3>
+    <div class="stars">⭐ 4.9 (1,876)</div>
+    <div class="price">₹1/- <s>₹99/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+  <!-- --- BOOK 4 - Math Table --- -->
+  <div class="card">
+    <img src="7image4.jpeg" alt="Math Book">
+    <h3>Math Table 2 - 30</h3>
+    <div class="stars">⭐ 4.7 (987)</div>
+    <div class="price">₹1/- <s>₹49/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+  <!-- --- BOOK 5 - Computer Shortcut --- -->
+  <div class="card">
+    <img src="7image5.jpeg" alt="Shortcut Book">
+    <h3>Computer Shortcut Keys</h3>
+    <div class="stars">⭐ 4.8 (1,120)</div>
+    <div class="price">₹1/- <s>₹49/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+  <!-- --- BOOK 6 - Hanuman Chalisa --- -->
+  <div class="card">
+    <img src="7image6.jpeg" alt="Hanuman Chalisa">
+    <h3>Hanuman Chalisa</h3>
+    <div class="stars">⭐ 5.0 (3,210)</div>
+    <div class="price">₹1/- <s>₹49/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+  <!-- --- BOOK 7 - MS Access --- -->
+  <div class="card">
+    <img src="7image7.jpeg" alt="Access Book">
+    <h3>MS Access Guide</h3>
+    <div class="stars">⭐ 4.8 (876)</div>
+    <div class="price">₹1/- <s>₹99/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+  <!-- --- BOOK 8 - MS Word --- -->
+  <div class="card">
+    <img src="7image1.jpeg" alt="Word Book">
+    <h3>MS Word Guide</h3>
+    <div class="stars">⭐ 4.8 (1,540)</div>
+    <div class="price">₹1/- <s>₹99/-</s></div>
+    <a class="buy" href="#">Buy Now</a>
+  </div>
+
+</div>
+<!-- ========== 4. EBOOK SECTION END ========== -->
+
+<!-- ========== 5. ALL EBOOKS BUTTON SECTION START ========== -->
+<!-- Ye bada button dabate hi sidha ebooks.html wala page khulega -->
+<a class="all-btn" href="ebooks.html">📚 Sabhi eBooks Dekhein - ebooks.html Pe Jao →</a>
+<!-- ========== 5. ALL EBOOKS BUTTON SECTION END ========== -->
+
+<!-- ========== 6. FOOTER SECTION START ========== -->
+<!-- Ye sabse neeche wala box hai - Contact, Link, Copyright -->
+<div class="footer">
+  <h3>Study Helpline</h3>
+  <p>Padhai Aasan, Sasti Aur Sabke Liye</p>
+  <p><a href="index.html">Home</a> | <a href="ebooks.html">All eBooks</a> | <a href="oneRS.html">₹1 Store</a> | <a href="computer.html">Computer</a></p>
+
+  <!-- WhatsApp Button - Yaha apna number daal dena -->
+  <a class="footer-btn" href="https://wa.me/919000000000">💬 WhatsApp Pe Baat Karo</a>
+
+  <p class="copy">© 2026 Study Helpline. All Rights Reserved.</p>
+</div>
+<!-- ========== 6. FOOTER SECTION END ========== -->
+
+</body>
+</html>

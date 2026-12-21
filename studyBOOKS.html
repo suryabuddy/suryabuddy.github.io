@@ -1,1 +1,99 @@
-
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SuryaBuddy - Study Helpline</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;color:#000}
+a{text-decoration:none}
+/* TOP YELLOW PATTI */
+.topbar{background:#FFCC00;display:flex;justify-content:space-between;align-items:center;padding:8px 18px;font-size:12px;font-weight:700;flex-wrap:wrap;gap:8px}
+.topbar .left{display:flex;gap:16px;flex-wrap:wrap}
+.topbar .right{display:flex;gap:8px;align-items:center}
+.topbar .join{background:#000;color:#FFCC00;padding:6px 12px;border-radius:20px}
+/* NAV */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:#fff;border-bottom:1px solid #eee;flex-wrap:wrap;gap:10px}
+.logo{font-size:22px;font-weight:900;line-height:1}
+.logo span{color:#FFCC00}
+.logo small{font-size:9px;letter-spacing:2px;color:#666}
+.nav-links{display:flex;gap:18px;font-size:13px;font-weight:700;flex-wrap:wrap}
+.nav-links a{color:#000}
+.nav-links a.active{color:#FFB800;border-bottom:2px solid #FFB800}
+.start{background:#000;color:#FFCC00;padding:10px 16px;border-radius:20px;font-weight:800;font-size:13px}
+/* HERO */
+.hero{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 0 0 18px;background:#fff;overflow:hidden;flex-wrap:wrap}
+.hero-left{flex:1;min-width:300px;padding:25px 0}
+.pill{background:#FFCC00;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:900}
+.hero-left h1{font-size:48px;line-height:.95;margin:12px 0 4px}
+.hero-left h1 span{color:#FFCC00}
+.hero-left h2{font-size:22px;letter-spacing:6px;margin-bottom:10px}
+.hero-left p{color:#555;font-size:13px;line-height:1.5;max-width:400px}
+.hero-btns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.btn-y{background:#FFCC00;color:#000;padding:11px 18px;border-radius:20px;font-weight:800;font-size:13px}
+.btn-w{border:1px solid #ddd;padding:10px 16px;border-radius:20px;font-weight:700;font-size:13px;color:#000}
+.hero-ticks{display:flex;gap:14px;margin-top:16px;font-size:12px;font-weight:700;color:#555;flex-wrap:wrap}
+.hero-right{flex:1.2;min-width:300px;position:relative;background:#000;border-radius:0 0 0 20px;overflow:hidden}
+.hero-right img{width:100%;display:block;min-height:320px;object-fit:cover}
+.hero-right .big{position:absolute;right:15px;top:20px;text-align:right;color:#fff;font-size:48px;font-weight:900;line-height:.9}
+.hero-right .big span{color:#FFCC00;font-size:52px}
+.hero-right .small{position:absolute;right:15px;bottom:20px;color:#fff;font-size:11px;letter-spacing:2px}
+/* 4 CARDS */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:18px;max-width:1200px;margin:auto}
+.card{background:#000;color:#fff;border-radius:12px;padding:18px;position:relative;overflow:hidden}
+.card .ic{font-size:28px}
+.card h3{margin:10px 0 2px;font-size:16px}
+.card p{font-size:12px;color:#bbb}
+.card .arrow{position:absolute;right:12px;bottom:12px;background:#FFCC00;color:#000;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900}
+/* RSCIT */
+.rscit{padding:10px 18px 18px;max-width:1200px;margin:auto}
+.rscit-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.rscit-top h2{font-size:22px}
+.rscit-top h2 span{background:#FFCC00;font-size:11px;padding:4px 8px;border-radius:6px;margin-right:8px}
+.rscit-top p{font-size:12px;color:#666;max-width:450px}
+.view{background:#000;color:#FFCC00;padding:10px 16px;border-radius:20px;font-size:13px;font-weight:800}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chips a{border:1px solid #ddd;padding:8px 12px;border-radius:20px;font-size:12px;font-weight:700;color:#000}
+/* EBOOKS */
+.ebooks{background:#f8f8f8;padding:20px 18px;display:flex;gap:20px;flex-wrap:wrap;max-width:1200px;margin:auto}
+.e-left{flex:1;min-width:280px}
+.e-left .prof{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #FFCC00;display:block}
+.e-left .name{background:#FFCC00;display:inline-block;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:800;margin-top:8px}
+.e-right{flex:3;min-width:300px}
+.e-right h2{font-size:24px}
+.e-right .sub{font-size:12px;color:#666}
+.e-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.e-item{background:#fff;border:1px solid #eee;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700}
+.e-item small{display:block;color:#888;font-weight:400}
+.e-bottom{display:flex;gap:20px;margin-top:14px;flex-wrap:wrap;font-size:12px}
+.e-bottom b{display:block}
+/* FOOTER */
+footer{background:#000;color:#ccc;padding:20px 18px}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:20px;max-width:1200px;margin:auto}
+.foot h4{color:#fff;margin-bottom:8px;font-size:14px}
+.foot a{color:#bbb;font-size:12px;display:block;margin:5px 0}
+.foot input{padding:10px;border-radius:20px;border:none;width:70%}
+.foot button{background:#FFCC00;border:none;padding:10px 14px;border-radius:20px;font-weight:800}
+.copy{max-width:1200px;margin:15px auto 0;border-top:1px solid #222;padding-top:12px;display:flex;justify-content:space-between;font-size:11px;flex-wrap:wrap}
+@media(max-width:700px){.cards{grid-template-columns:1fr 1fr}.e-grid{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.hero{padding:0 12px}.hero-right .big{font-size:32px}.hero-left h1{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="left"><span>📍 Your Study Helpline for Speed Learning</span><span>📞 +91 98765 43210</span><span>✉️ hello@suryabuddy.in</span></div><div class="right"><span>Follow Us: f 📸 ▶️ ✈️ 💬 𝕏</span><a class="join" href="#">✈️ Join Telegram</a></div></div>
+<div class="nav"><div class="logo">S3 <span>SURYA BUDDY</span><br><small>suryabuddy.in • STUDY HELPLINE</small></div><div class="nav-links"><a class="active" href="#">Home</a><a href="#">Typing</a><a href="#">YouTube Section</a><a href="#">RSCIT Notes</a><a href="#">Ebook Section</a><a href="#">About</a><a href="#">Contact</a></div><a class="start" href="#">Start Learning →</a></div>
+<div class="hero">
+<div class="hero-left"><span class="pill">★ HI I'M SURYA</span><h1>Hi I'm<br>Surya</h1><h2>FOUNDER</h2><p>Your Study Buddy for Fast, Simple & Smart Learning. Notes, Typing Practice, Videos & Ebooks — All in One Place.</p><div class="hero-btns"><a class="btn-y" href="#">Explore Study Material →</a><a class="btn-w" href="#">▶ Watch on YouTube</a></div><div class="hero-ticks"><span>✓ Easy Notes</span><span>⚡ Fast Learning</span><span>📖 Free Ebooks</span></div></div>
+<div class="hero-right"><img src="banner.jpg" alt="High Speed Learn"><div class="big">HIGH<br><span>LEARN</span></div><div class="small">NOTES • TYPING • VIDEOS • EBOOKS</div></div>
+</div>
+<div class="cards">
+<div class="card"><div class="ic">⌨️ Aa</div><h3>Typing</h3><p>Practice & Improve Speed</p><span class="arrow">→</span></div>
+<div class="card"><div class="ic">▶️</div><h3>YouTube Section</h3><p>Study Videos & Tutorials</p><span class="arrow">→</span></div>
+<div class="card"><div class="ic">📖</div><h3>RSCIT Notes</h3><p>Complete Chapter-wise Notes</p><span class="arrow">→</span></div>
+<div class="card"><div class="ic">📚</div><h3>Ebook Section</h3><p>Download Free Ebooks</p><span class="arrow">→</span></div>
+</div>
+<div class="rscit"><div class="rscit-top"><div><h2><span>RSCIT</span> RSCIT Notes</h2><p>Complete coverage for RSCIT exam — easy language, important questions & chapter-wise preparation.</p></div><a class="view" href="#">View All 15 Chapters →</a></div><div class="chips"><a href="#">1 Computer Basics</a><a href="#">2 Internet & Email</a><a href="#">📄 MS Word</a><a href="#">📊 MS Excel</a><a href="#">📊 MS PowerPoint</a><a href="#">🌐 Digital Services</a><a href="#">•••</a></div></div>
+<div class="ebooks"><div class="e-left"><img class="prof" src="photo.jpg"><span class="name">Surya<br><small>Founder, SuryaBuddy</small></span></div><div class="e-right"><span style="background:#FFCC00;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:800">EBOOK SECTION</span><h2>Browse Ebooks by Category</h2><p class="sub">Choose your category and download free ebooks to boost your learning.</p><div class="e-grid"><div class="e-item"><div>💻 Computer<small>Basics & Practice</small></div>→</div><div class="e-item"><div>📊 Excel & Office<small>Sheets & Documents</small></div>→</div><div class="e-item"><div>🌐 Internet & Digital<small>Online Essentials</small></div>→</div><div class="e-item"><div>🎓 Exam & Career<small>Guides & Tips</small></div>→</div><div class="e-item"><div>📚 Study Material<small>Notes & PDFs</small></div>→</div><div class="e-item"><div>💡 Skill Development<small>Learn & Grow</small></div>→</div></div><div class="e-bottom"><div><b>🎯 Mission</b>Make learning simple<br>for every student</div><div><b>❤️ Vision</b>Help students grow<br>with right resources</div><div><b>👥 For You</b>Built for students,<br>by a student.</div></div><a class="btn-y" href="#" style="display:inline-block;margin-top:14px">Know More About Me →</a></div></div>
+<footer><div class="foot"><div><h4>S3 SURYA BUDDY</h4><p style="font-size:12px">High Speed Learning for RSCIT, Typing, Videos & Ebooks — your trusted study buddy.</p></div><div><h4>Quick Links</h4><a href="#">Home</a><a href="#">Typing</a><a href="#">YouTube Section</a><a href="#">RSCIT Notes</a><a href="#">Ebook Section</a></div><div><h4>Popular Categories</h4><a href="#">Computer Ebooks</a><a href="#">RSCIT Chapters</a><a href="#">Typing Practice</a><a href="#">Office Tools</a><a href="#">Exam Guides</a></div><div><h4>Stay Connected</h4><p style="font-size:12px">Get updates on new notes, ebooks & videos.</p><div style="margin-top:10px"><input placeholder="Enter your email"><button>Subscribe →</button></div></div></div><div class="copy"><span>© 2025 suryabuddy.in | Study Helpline. All Rights Reserved.</span><span>Made with passion for students ❤️ • Privacy Policy • Terms</span></div></footer>
+</body>
+</html>

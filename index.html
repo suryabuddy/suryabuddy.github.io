@@ -3,95 +3,79 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SuryaBuddy - Study Helpline | RSCIT, Typing, Ebooks</title>
+<title>SuryaBuddy - Study Helpline</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#fff;color:#000}
+body{background:#fff}
 a{text-decoration:none}
-/* TOP PATTI */
-.topbar{background:#FFCC00;display:flex;justify-content:space-between;align-items:center;padding:8px 18px;font-size:12px;font-weight:700;flex-wrap:wrap;gap:8px}
-.topbar .left,.topbar .right{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.topbar .join{background:#000;color:#FFCC00;padding:6px 12px;border-radius:20px}
-/* NAV */
-.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:#fff;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:99;border-bottom:1px solid #eee}
-.logo{font-size:22px;font-weight:900;line-height:1}
-.logo span{color:#FFCC00}
-.logo small{font-size:9px;letter-spacing:2px;color:#666;font-weight:700}
-.nav-links{display:flex;gap:18px;font-size:13px;font-weight:700;flex-wrap:wrap}
-.nav-links a{color:#000}
-.nav-links a.active{color:#EAB308}
+
+/* UPAR WALI PATTI - YELLOW + WHITE */
+.top-yellow{background:#FFCC00;display:flex;justify-content:space-between;align-items:center;padding:8px 18px;font-size:12px;font-weight:700;flex-wrap:wrap;gap:8px}
+.top-white{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;flex-wrap:wrap;gap:10px;position:sticky;top:0;background:#fff;z-index:99;border-bottom:1px solid #eee}
+.logo{font-size:22px;font-weight:900;line-height:1}.logo span{color:#FFCC00}.logo small{font-size:9px;letter-spacing:2px;color:#666}
+.links{display:flex;gap:18px;font-size:13px;font-weight:700;flex-wrap:wrap}.links a{color:#000}.links a.on{color:#EAB308}
 .start{background:#000;color:#FFCC00;padding:10px 16px;border-radius:20px;font-weight:800;font-size:13px}
-/* HERO */
-.hero{display:flex;justify-content:space-between;align-items:stretch;gap:0;background:#fff;overflow:hidden;flex-wrap:wrap}
-.hero-left{flex:1;min-width:320px;padding:30px 18px}
-.pill{background:#FFCC00;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:900}
-.hero-left h1{font-size:52px;line-height:.95;margin:14px 0 4px}
-.hero-left h1 span{color:#000}
-.hero-left h2{font-size:22px;letter-spacing:8px;margin-bottom:10px}
-.hero-left h2 span{color:#FFCC00}
-.hero-left p{color:#555;font-size:13px;line-height:1.5;max-width:420px}
-.hero-btns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
-.btn-y{background:#FFCC00;color:#000;padding:11px 18px;border-radius:20px;font-weight:800;font-size:13px}
-.btn-w{border:1px solid #ddd;padding:10px 16px;border-radius:20px;font-weight:700;font-size:13px;color:#000}
-.hero-ticks{display:flex;gap:14px;margin-top:16px;font-size:12px;font-weight:700;color:#555;flex-wrap:wrap}
-.hero-right{flex:1.3;min-width:320px;position:relative;overflow:hidden;min-height:340px}
-.hero-right img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
-/* 4 CARDS */
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:18px;max-width:1200px;margin:auto}
-.card{background:#000;color:#fff;border-radius:12px;padding:18px;position:relative;overflow:hidden;min-height:120px}
-.card .ic{font-size:28px}
-.card h3{margin:10px 0 2px;font-size:16px}
-.card p{font-size:12px;color:#bbb}
-.card .arrow{position:absolute;right:12px;bottom:12px;background:#FFCC00;color:#000;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900}
-/* RSCIT */
-.rscit{padding:10px 18px 18px;max-width:1200px;margin:auto}
-.rscit-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.rscit-top h2{font-size:22px}
-.rscit-top h2 span{background:#FFCC00;font-size:11px;padding:4px 8px;border-radius:6px;margin-right:8px}
-.rscit-top p{font-size:12px;color:#666;max-width:450px;margin-top:4px}
-.view{background:#000;color:#FFCC00;padding:10px 16px;border-radius:20px;font-size:13px;font-weight:800}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.chips a{border:1px solid #ddd;padding:8px 12px;border-radius:20px;font-size:12px;font-weight:700;color:#000;background:#fff}
-/* EBOOKS */
-.ebooks{background:#f2f2f2;padding:0;position:relative;overflow:hidden}
-.e-inner{display:flex;gap:20px;flex-wrap:wrap;max-width:1200px;margin:auto;padding:22px 18px;position:relative;z-index:2}
-.e-left{flex:1;min-width:180px;text-align:center}
-.e-left .prof{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #FFCC00;display:block;margin:auto}
-.e-left .name{background:#FFCC00;display:inline-block;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:800;margin-top:8px;line-height:1.3}
-.e-right{flex:3;min-width:300px}
-.e-right h2{font-size:26px;margin:6px 0}
-.e-right .sub{font-size:12px;color:#666}
-.e-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.e-item{background:#fff;border:1px solid #eee;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700}
-.e-item small{display:block;color:#888;font-weight:400}
-.e-bottom{display:flex;gap:24px;margin-top:14px;flex-wrap:wrap;font-size:12px}
-.e-bottom b{display:block;font-size:13px}
-/* FOOTER */
-footer{background:#000;color:#ccc;padding:22px 18px 12px}
-.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:20px;max-width:1200px;margin:auto}
-.foot h4{color:#fff;margin-bottom:8px;font-size:14px}
-.foot a{color:#bbb;font-size:12px;display:block;margin:5px 0}
-.foot input{padding:10px;border-radius:20px;border:none;width:62%}
-.foot button{background:#FFCC00;border:none;padding:10px 14px;border-radius:20px;font-weight:800}
-.copy{max-width:1200px;margin:15px auto 0;border-top:1px solid #222;padding-top:12px;display:flex;justify-content:space-between;font-size:11px;flex-wrap:wrap;gap:8px}
-@media(max-width:700px){.cards{grid-template-columns:1fr 1fr}.e-grid{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.hero-left h1{font-size:38px}.hero-right{min-height:220px;position:relative}.hero-right img{position:relative}}
+
+/* HERO - IMAGE PURI SCREEN PE */
+.hero{position:relative;width:100%;height:92vh;min-height:520px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-btns{position:absolute;left:0;right:0;bottom:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding:0 12px;z-index:2}
+.hero-btns a{padding:13px 24px;border-radius:30px;font-weight:800;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+.b1{background:#000;color:#fff}.b2{background:#FFCC00;color:#000}.b3{background:#000;color:#fff}.b4{background:#000;color:#fff}
+
+/* ABOUT - IMAGE KE NICHE */
+.about{background:#000;color:#fff;margin:14px;border-radius:16px;overflow:hidden}
+.about-in{display:flex;gap:22px;flex-wrap:wrap;padding:24px;align-items:center}
+.prof{width:135px;height:135px;border-radius:50%;object-fit:cover;border:4px solid #FFCC00;display:block;margin:auto}
+footer{background:#000;color:#aaa;padding:14px;text-align:center;font-size:11px;border-top:1px solid #222}
+@media(max-width:700px){.hero{height:auto;min-height:0}.hero img{height:auto}.links{display:none}.hero-btns{bottom:12px}.hero-btns a{padding:10px 16px;font-size:12px}}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="left"><span>📍 Your Study Helpline for Speed Learning</span><span>📞 +91 98765 43210</span><span>✉️ hello@suryabuddy.in</span></div><div class="right"><span>Follow Us: f 📸 ▶️ ✈️ 💬 𝕏</span><a class="join" href="#">✈️ Join Telegram</a></div></div>
-<div class="nav"><div class="logo">S3 <span>SURYA BUDDY</span><br><small>suryabuddy.in • STUDY HELPLINE</small></div><div class="nav-links"><a class="active" href="#">Home</a><a href="typing.html">Typing</a><a href="youtube.html">YouTube Section</a><a href="rscit.html">RSCIT Notes</a><a href="ebooks.html">Ebook Section</a><a href="#">About</a><a href="#">Contact</a></div><a class="start" href="#">Start Learning →</a></div>
+
+<!-- 1. UPAR WALI PATTI -->
+<div class="top-yellow">
+  <span> Your Study Helpline for Speed Learning</span>
+  </div>
+<div class="top-white">
+  <div class="logo">SB <span>SURYA BUDDY</span><br><small>suryabuddy.in • STUDY HELPLINE</small></div>
+  <div class="links"><a class="on" href="#">Home</a><a href="typing.html">Typing</a><a href="youtube.html">YouTube Section</a><a href="rscit.html">RSCIT Notes</a><a href="ebooks.html">Ebook Section</a><a href="#">About</a><a href="#">Contact</a></div>
+  <a class="start" href="#">Start Learning →</a>
+</div>
+
+<!-- 2. IMAGE PURI SCREEN PE + BUTTON UPAR -->
 <div class="hero">
-<div class="hero-left"><span class="pill">★ HI I'M SURYA</span><h1>Hi I'm<br><span>Surya</span></h1><h2>F O U N D E R <span>___</span></h2><p>Your Study Buddy for Fast, Simple & Smart Learning. Notes, Typing Practice, Videos & Ebooks — All in One Place.</p><div class="hero-btns"><a class="btn-y" href="#">Explore Study Material →</a><a class="btn-w" href="#">▶ Watch on YouTube</a></div><div class="hero-ticks"><span>✓ Easy Notes</span><span>⚡ Fast Learning</span><span>📖 Free Ebooks</span></div></div>
-<div class="hero-right"><img src="banner.jpg" alt="High Speed Learn"></div>
+  <img src="banner.jpg" alt="Hi I'm Surya Founder - High Speed Learn">
+  <div class="hero-btns">
+    <a class="b1" href="typing.html">⌨️ Typing</a>
+    <a class="b2" href="youtube.html">▶️ YouTube Section</a>
+    <a class="b3" href="rscit.html">📖 RSCIT Notes</a>
+    <a class="b4" href="ebooks.html">📚 Ebook Section</a>
+  </div>
 </div>
-<div class="cards">
-<a class="card" href="typing.html"><div class="ic">⌨️ Aa</div><h3>Typing</h3><p>Practice & Improve Speed</p><span class="arrow">→</span></a>
-<a class="card" href="youtube.html"><div class="ic">▶️</div><h3>YouTube Section</h3><p>Study Videos & Tutorials</p><span class="arrow">→</span></a>
-<a class="card" href="rscit.html"><div class="ic">📖</div><h3>RSCIT Notes</h3><p>Complete Chapter-wise Notes</p><span class="arrow">→</span></a>
-<a class="card" href="ebooks.html"><div class="ic">📚</div><h3>Ebook Section</h3><p>Download Free Ebooks</p><span class="arrow">→</span></a>
+
+<!-- 3. ABOUT SECTION - IMAGE KE NICHE -->
+<div class="about">
+  <div class="about-in">
+    <div style="text-align:center;min-width:170px">
+      <img class="prof" src="photo.jpg">
+      <div style="background:#FFCC00;color:#000;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:800;margin-top:8px;line-height:1.3">Surya<br><small>Founder, SuryaBuddy</small></div>
+    </div>
+    <div style="flex:1;min-width:280px">
+      <span style="color:#FFCC00;font-size:11px;font-weight:800;letter-spacing:2px">ABOUT ME —</span>
+      <h2 style="font-size:28px;margin:6px 0">Surya <span style="font-size:16px;color:#FFCC00">Founder, SuryaBuddy</span></h2>
+      <p style="font-size:13px;color:#ccc;line-height:1.6;max-width:600px">I started SuryaBuddy to make learning simple, practical and free for every student. Here you will find quality typing practice, complete RSCIT notes, helpful ebooks and easy-to-understand videos — all in one place.</p>
+      <div style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap">
+        <div style="background:#111;padding:12px;border-radius:10px;font-size:12px;flex:1;min-width:160px"><b>🎯 Our Mission</b><br><span style="color:#bbb">To make learning easy, fast and accessible</span></div>
+        <div style="background:#111;padding:12px;border-radius:10px;font-size:12px;flex:1;min-width:160px"><b>👁️ Our Vision</b><br><span style="color:#bbb">For You — to build skills & confidence</span></div>
+        <div style="background:#111;padding:12px;border-radius:10px;font-size:12px;flex:1;min-width:160px"><b>👥 For You</b><br><span style="color:#bbb">Built for students, by a student.</span></div>
+      </div>
+      <a href="#" style="background:#FFCC00;color:#000;padding:11px 18px;border-radius:20px;font-weight:800;font-size:13px;display:inline-block;margin-top:14px">Know More About Me →</a>
+    </div>
+  </div>
 </div>
-<div class="rscit"><div class="rscit-top"><div><h2><span>RSCIT</span> RSCIT Notes</h2><p>Complete coverage for RSCIT exam — easy language, important questions & chapter-wise preparation.</p></div><a class="view" href="rscit.html">View All 15 Chapters →</a></div><div class="chips"><a href="rscit.html">1 Computer Basics</a><a href="rscit.html">2 Internet & Email</a><a href="rscit.html">📄 MS Word</a><a href="rscit.html">📊 MS Excel</a><a href="rscit.html">📊 MS PowerPoint</a><a href="rscit.html">🌐 Digital Services</a><a href="rscit.html">•••</a></div></div>
-<div class="ebooks"><div class="e-inner"><div class="e-left"><img class="prof" src="photo.jpg" alt="Surya"><span class="name">Surya<br><small>Founder, SuryaBuddy</small></span></div><div class="e-right"><span style="background:#FFCC00;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:800">EBOOK SECTION</span><h2>Browse Ebooks by Category</h2><p class="sub">Choose your category and download free ebooks to boost your learning.</p><div class="e-grid"><div class="e-item"><div>💻 Computer<small>Basics & Practice</small></div>→</div><div class="e-item"><div>📊 Excel & Office<small>Sheets & Documents</small></div>→</div><div class="e-item"><div>🌐 Internet & Digital<small>Online Essentials</small></div>→</div><div class="e-item"><div>🎓 Exam & Career<small>Guides & Tips</small></div>→</div><div class="e-item"><div>📚 Study Material<small>Notes & PDFs</small></div>→</div><div class="e-item"><div>💡 Skill Development<small>Learn & Grow</small></div>→</div></div><div class="e-bottom"><div><b>🎯 Mission</b>Make learning simple<br>for every student</div><div><b>❤️ Vision</b>Help students grow<br>with right resources</div><div><b>👥 For You</b>Built for students,<br>by a student.</div></div><a class="btn-y" href="#" style="display:inline-block;margin-top:14px">Know More About Me →</a></div></div></div>
-<footer><div class="foot"><div><h4>S3 SURYA BUDDY</h4><p style="font-size:12px;line-height:1.5">High Speed Learning for RSCIT, Typing, Videos & Ebooks — your trusted study buddy.</p><p style="margin-top:10px">f 📸 ▶️ ✈️ 💬</p></div><div><h4>Quick Links</h4><a href="#">Home</a><a href="#">Typing</a><a href="#">YouTube Section</a><a href="#">RSCIT Notes</a><a href="#">Ebook Section</a></div><div><h4>Popular Categories</h4><a href="#">Computer Ebooks</a><a href="#">RSCIT Chapters</a><a href="#">Typing Practice</a><a href="#">Office Tools</a><a href="#">Exam Guides</a></div><div><h4>Stay Connected</h4><p style="font-size:12px">Get updates on new notes, ebooks & videos.</p><div style="margin-top:10px"><input placeholder="Enter your email"><button>Subscribe →</button></div></div></div><div class="copy"><span>© 2025 suryabuddy.in | Study Helpline. All Rights Reserved.</span><span>Made with passion for students ❤️ • Privacy Policy • Terms</span></div></footer>
+
+<footer>© 2026 suryabuddy.in | Study Helpline. All Rights Reserved. • Made with passion for students </footer>
+
 </body>
 </html>

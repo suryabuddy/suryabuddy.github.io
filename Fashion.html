@@ -1,1 +1,111 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eBook Store - SuryaBuddy</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#f1f5f9}
+.header{background:linear-gradient(90deg,#000 0%,#1a1a00 50%,#3a2f00 85%,#FFCC00 130%);color:#fff;padding:14px 14px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #FFCC00}
+.h-left{display:flex;gap:12px;align-items:center}
+.photo{width:58px;height:58px;background:#ddd;border-radius:50%;flex-shrink:0;display:grid;place-items:center;overflow:hidden;border:3px solid #FFCC00}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo svg{width:36px;height:36px;fill:#888}
+.h-left h1{font-size:24px;line-height:1.1;font-weight:900}.h-left h1 span{background:linear-gradient(90deg,#FFCC00,#FFE95A,#FFAA00);-webkit-background-clip:text;-webkit-text-fill-color:transparent;color:#FFCC00}
+.h-left p{font-size:11px;margin-top:4px;letter-spacing:1.5px;text-transform:uppercase;opacity:.95}
+.social-row{display:flex;gap:8px}
+.social-row a{width:38px;height:38px;background:#fff;border-radius:50%;display:grid;place-items:center;border:2px solid #FFCC00}
+.social-row a svg{width:22px;height:22px;display:block}
+.title-bar{background:#000;color:#fff;text-align:center;padding:20px 14px;border-bottom:3px solid #FFCC00}
+.title-bar h2{font-size:26px;font-weight:900}.title-bar h2 span{color:#FFCC00}
+.title-bar p{font-size:13px;margin-top:6px;color:#ccc}
+.counter{background:#000;color:#fff;border:2px solid #FFCC00;border-radius:12px;padding:14px;margin:15px auto;max-width:1250px;display:flex;justify-content:space-around;text-align:center}
+.counter b{font-size:22px;color:#FFCC00;display:block}.counter span{font-size:11px;color:#ccc}
+@keyframes blink{0%{opacity:1}50%{opacity:.3}100%{opacity:1}}
+.live{animation:blink 1.2s infinite;color:#00FF88}
+.topbar{background:white;border-radius:14px;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.06);max-width:1250px;margin:0 auto 15px auto}
+.topbar h1{font-size:24px;color:#1a2340}
+.search-box input{padding:10px 15px;border:2px solid #000;border-radius:8px;width:300px}
+.wrap{max-width:1250px;margin:0 auto;padding:0 15px 15px}
+.wrap h2{font-size:28px;color:#1a2340}
+.sub{color:#555;margin-bottom:15px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.card{background:white;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08);border:2px solid #000000}
+.cover{height:180px;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:contain;display:block;background:white}
+.info{padding:10px}
+.info h3{font-size:13px;min-height:32px;margin-bottom:4px;text-transform:uppercase}
+.meta{font-size:11px;color:#666;margin-bottom:4px}
+.price{color:#000000;font-weight:800;font-size:16px;margin:4px 0}
+.price s{color:#888;font-size:11px}
+.btn{display:block;background:#FFD500;color:#000000;padding:9px;border-radius:6px;text-decoration:none;font-weight:700;font-size:13px;margin-top:6px;border:none}
+.footer{text-align:center;color:#666;font-size:13px;margin-top:20px;line-height:1.6}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.topbar{flex-direction:column;gap:10px}.search-box input{width:100%}}
+@media(max-width:600px){.header{padding:10px;flex-wrap:wrap}.h-left h1{font-size:18px}.h-left p{font-size:9px}.photo{width:48px;height:48px}.social-row a{width:32px;height:32px}.social-row a svg{width:18px;height:18px}.title-bar h2{font-size:21px}.counter b{font-size:18px}}
+</style>
+<link rel="icon" type="image/jpeg" href="photo.jpg">
+</head>
+<body>
 
+<div class="header">
+  <div class="h-left">
+    <div class="photo"><img src="photo.jpg" onerror="this.style.display='none'"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6z"/></svg></div>
+    <div><h1><b>HI I AM <span>SURYA</span></b></h1><p>Founder of studyhelpline</p></div>
+  </div>
+  <div class="social-row">
+    <a href="https://www.youtube.com/@studyhelpline1999" target="_blank"><svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23 12s0-3.85-.5-5.7a2.9 2.9 0 0 0-2-2C18.6 3.75 12 3.75 12 3.75s-6.6 0-8.5.55a2.9 2.9 0 0 0-2 2C1 8.15 1 12 1 12s0 3.85.5 5.7a2.9 2.9 0 0 0 2 2c1.9.55 8.5.55 8.5.55s6.6 0 8.5-.55a2.9 2.9 0 0 0 2-2c.5-1.85.5-5.7.5-5.7zM9.8 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+    <a href="https://instagram.com/studyhelpline1999" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="#E1306C" stroke="none"/></svg></a>
+    <a href="https://whatsapp.com/channel/0029VbDstCEB4hdNAkt9ES1f" target="_blank"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.9 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z"/></svg></a>
+    <a href="https://suryabuddy.in" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></a>
+  </div>
+</div>
+
+<div class="title-bar"><h2>eBook <span>Store</span></h2><p>Explore eBooks • Instant Download • Affordable Learning</p></div>
+
+<div class="wrap">
+<!-- Category Buttons - 6 Buttons - Yellow + Black - No Border -->
+<div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:14px 0;">
+  <a href="RajasthanGK.html" style="background:#FFD500;color:black;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px;">📚 Rajasthan GK</a>
+  <a href="OneRS.html" style="background:#FFD500;color:black;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px;">💰 One Rs</a>
+  <a href="NonTech.html" style="background:#FFD500;color:black;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px;">📖 Non-Tech</a>
+  <a href="Tech.html" style="background:#FFD500;color:black;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px;">💻 Tech</a>
+  <a href="Health.html" style="background:#FFD500;color:black;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px;">❤️ Health</a>
+  <a href="Fashion.html" style="background:#FFD500;color:black;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px;">👗 Fashion</a>
+</div>
+
+<div class="topbar"><h1>📖 Our eBooks</h1><div class="search-box"><input type="text" id="search" placeholder="Search for eBooks..." onkeyup="searchBooks()"></div></div>
+<p class="sub">Payment hone ke baad direct book download ka link wahi show hoga, process complete hone ke baad kuch hi seconds mein (jaldbaji na karein)</p>
+
+<div class="grid" id="grid">
+
+<!-- 6 MEHNDI - PAYMENT LINK SAME -->
+<div class="card" style="background:#FFFFFF;border:2px solid #000000;border-radius:16px;overflow:hidden;"><div class="cover"><img src="MEHNDI%20DESIGN%20EBOOK.jpeg"></div><div class="info" style="background:#FFFFFF;padding:12px;"><h3 style="background:#000000;color:#FFD500;padding:8px;border-radius:8px;margin:0;font-size:16px;">MEHNDI DESIGN EBOOK</h3><p style="margin:6px 0;font-size:12px;color:#555555;">✅ Verified</p><div class="meta" style="background:#FFF8DC;color:#000000;border:1px solid #FFD500;padding:6px;border-radius:8px;font-weight:bold;font-size:12px;">With image</div><div class="price" style="color:#000000;font-size:20px;font-weight:800;margin:8px 0;">₹7 <s style="color:#888888;font-size:14px;">₹49</s></div><a href="https://rzp.io/rzp/0SlFPQ5" target="_blank" class="btn" style="display:block;text-align:center;background:#FFD500 !important;color:#000000 !important;border:none !important;padding:11px;border-radius:10px;text-decoration:none;font-weight:800;">Buy Now</a></div></div>
+
+
+<div class="footer" id="footer">Our ebook is digital product so do not resell it or publish it on your own platform (refund policy on ebooks - if you have any trouble for download related please contact our team or chat support) also give your feedback</div>
+</div>
+
+<div style="background:linear-gradient(90deg,#000 0%,#1a1a00 50%,#3a2f00 85%,#FFCC00 130%);border-top:3px solid #FFCC00;padding:22px 16px">
+<div style="max-width:1200px;margin:0 auto">
+<h2 style="color:#FFCC00;margin-bottom:12px;font-size:24px;font-weight:900">About SuryaBuddy</h2>
+<p style="color:#fff;margin-bottom:8px;">SuryaBuddy ek <b style="color:#FFCC00">Technical Skill</b> wali website hai.</p>
+<p style="color:#fff;margin-bottom:8px;">Yahan hum <b style="color:#FFCC00">Free YouTube Courses</b> dete hain - competition or learn & earn or technical computer skills related courses.</p>
+<p style="color:#000;font-weight:800;background:#FFCC00;display:inline-block;padding:6px 12px;border-radius:8px;">Pehle Demo dekhen, uske baad hi kuch purchase karen.</p>
+<p style="color:#FFCC00;font-weight:800;margin-top:10px;"><b>Study Helpline & Team(BITTU) SuryaBuddy</b> - <span style="color:#fff">Aapki padhai me madad ke liye humesha aapke saath.</span></p>
+<div style="border-top:1px solid #444;padding-top:14px;text-align:center;margin-top:14px"><a href="privacy.html" style="color:#fff;margin:10px;">Privacy Policy</a> | <a href="terms.html" style="color:#fff;margin:10px;">Terms</a> | <a href="refund.html" style="color:#fff;margin:10px;">Refund Policy</a> | <a href="index.html" style="color:#fff;margin:10px;">Home</a><p style="margin-top:10px;font-size:12px;color:#ccc;">© 2026 SuryaBuddy | suryabuddy.contact@gmail.com</p></div>
+</div></div>
+
+<script>
+function searchBooks(){
+  let q=document.getElementById('search').value.toLowerCase();
+  let count=0; let total=document.querySelectorAll('.card').length;
+  document.querySelectorAll('.card').forEach(c=>{
+    let show=c.innerText.toLowerCase().includes(q);
+    c.style.display=show?'block':'none'; if(show) count++;
+  });
+  document.getElementById('footer').innerText = 'Showing '+count+' of '+total+' eBooks • Page 1 of 1';
+}
+</script>
+</body>
+</html>

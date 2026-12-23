@@ -3,11 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>English Typing - STUDY HELPLINE</title>
+<title>English Hindi Typing - STUDY HELPLINE</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
-body{background:#000;color:#fff}
-.header{background:linear-gradient(90deg,#000 0%,#1a1a00 50%,#3a2f00 85%,#FFCC00 130%);color:#fff;padding:14px 14px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #FFCC00}
+/* POORI WEBSITE KE PEECHE CAR WALI PHOTO */
+body{background:url('banner.jpg') center/cover no-repeat fixed;color:#fff;position:relative;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:0}
+body>*{position:relative;z-index:2}
+
+.header{background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(26,26,0,.92) 50%,rgba(58,47,0,.92) 85%,rgba(255,204,0,.92) 130%);color:#fff;padding:14px 14px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #FFCC00}
 .h-left{display:flex;gap:12px;align-items:center}
 .photo{width:58px;height:58px;background:#ddd;border-radius:50%;flex-shrink:0;display:grid;place-items:center;overflow:hidden;border:3px solid #FFCC00}
 .photo img{width:100%;height:100%;object-fit:cover}
@@ -17,27 +21,26 @@ body{background:#000;color:#fff}
 .social-row{display:flex;gap:8px}
 .social-row a{width:38px;height:38px;background:#fff;border-radius:50%;display:grid;place-items:center;border:2px solid #FFCC00}
 .social-row a svg{width:22px;height:22px;display:block}
-/* MAIN - CAR BACKGROUND */
-.main{background:url('banner.jpg') center/cover no-repeat;position:relative;min-height:520px;padding:16px 12px 18px}
-.main::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.72)}
-.main>*{position:relative;z-index:2}
+
+/* MAIN AB TRANSPARENT HAI, CAR PHOTO PEECHE DIKHEGI */
+.main{background:transparent;position:relative;min-height:520px;padding:16px 12px 18px}
 .top-row{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.top-row button{border:2px solid #FFCC00;background:rgba(0,0,0,.7);color:#fff;padding:9px 16px;border-radius:20px;font-weight:800;cursor:pointer}
+.top-row button{border:2px solid #FFCC00;background:rgba(0,0,0,.75);color:#fff;padding:9px 16px;border-radius:20px;font-weight:800;cursor:pointer}
 .top-row button.active{background:#FFCC00;color:#000}
 .top-row button.restart{background:#fff;color:#000;border-color:#fff}
-.type-box{background:rgba(0,0,0,.65);border:2px solid #FFCC00;border-radius:14px;padding:16px;max-width:900px;margin:0 auto;min-height:130px}
+.lang-row button{font-size:16px;padding:11px 28px}
+.lesson-row button{font-size:13px;padding:8px 13px}
+.type-box{background:rgba(0,0,0,.68);border:2px solid #FFCC00;border-radius:14px;padding:16px;max-width:900px;margin:0 auto;min-height:130px}
 #words{font-size:21px;line-height:1.8;letter-spacing:.5px;word-spacing:6px;color:#ccc}
 #words span{padding:1px 2px;border-radius:3px}
 #words span.cur{background:#FFCC00;color:#000}
 #words span.ok{color:#00FF88}
 #words span.bad{color:#FF4444;text-decoration:underline}
-#words span.space.ok{background:transparent}
 .stats{display:flex;gap:10px;justify-content:center;max-width:900px;margin:14px auto 0}
-.stat{flex:1;background:#000;border:2px solid #FFCC00;border-radius:12px;text-align:center;padding:10px 4px}
+.stat{flex:1;background:rgba(0,0,0,.82);border:2px solid #FFCC00;border-radius:12px;text-align:center;padding:10px 4px}
 .stat b{font-size:22px;color:#FFCC00;display:block}
 .stat span{font-size:11px;color:#ccc;letter-spacing:1px}
-/* COLORFUL KEYBOARD */
-.kb{max-width:900px;margin:14px auto 0;background:rgba(0,0,0,.7);border:2px solid #444;border-radius:14px;padding:10px}
+.kb{max-width:900px;margin:14px auto 0;background:rgba(0,0,0,.72);border:2px solid #FFCC00;border-radius:14px;padding:10px}
 .krow{display:flex;gap:5px;justify-content:center;margin-bottom:5px}
 .key{flex:1;height:46px;border-radius:8px;display:grid;place-items:center;font-weight:900;font-size:14px;color:#000;border:2px solid rgba(255,255,255,.3);min-width:0}
 .key.active{transform:scale(1.15);outline:3px solid #fff;z-index:2}
@@ -46,6 +49,7 @@ body{background:#000;color:#fff}
 .hint{text-align:center;font-size:12px;color:#ddd;margin-top:10px}
 .hint b{color:#FFCC00}
 .back{display:block;max-width:300px;margin:16px auto 0;text-align:center;background:#FFCC00;color:#000;padding:13px;border-radius:30px;font-weight:800;text-decoration:none}
+.footer{background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(26,26,0,.92) 50%,rgba(58,47,0,.92) 85%,rgba(255,204,0,.92) 130%);border-top:3px solid #FFCC00;padding:22px 16px}
 @media(max-width:600px){
 .header{padding:10px;flex-wrap:wrap}.h-left h1{font-size:18px}.h-left p{font-size:9px}.photo{width:48px;height:48px}.social-row a{width:32px;height:32px}.social-row a svg{width:18px;height:18px}
 #words{font-size:18px;word-spacing:4px}.key{height:38px;font-size:11px}.stat b{font-size:18px}
@@ -69,92 +73,40 @@ body{background:#000;color:#fff}
 </div>
 
 <div class="main">
-  <div class="top-row">
-     <button onclick="setTime(60,this)" class="active">60s</button>
-    <button onclick="setTime(120,this)" class="active">120s</button>
-     <button onclick="setTime(180,this)" class="active">180s</button>
-     <button onclick="setTime(240,this)" class="active">240s</button>
-     <button onclick="setTime(300,this)" class="active">300s</button>
-     <button onclick="setTime(360,this)" class="active">360s</button>
- <button onclick="setTime(420,this)" class="active">420s</button>
- <button onclick="setTime(480,this)" class="active">480s</button>
-     <button onclick="setTime(540,this)" class="active">540s</button>
-     <button onclick="setTime(600,this)" class="active">600s</button>
+  <div class="top-row lang-row">
+    <button onclick="setLang('en',this)" class="active">English Typing</button>
+    <button onclick="setLang('hi',this)">हिंदी Typing</button>
+  </div>
+  <div class="top-row lesson-row" id="lessonRow"></div>
+  <div class="top-row" id="timeRow">
+    <button onclick="setTime(60,this)" class="active">60s</button>
+    <button onclick="setTime(120,this)">120s</button>
+    <button onclick="setTime(180,this)">180s</button>
+    <button onclick="setTime(240,this)">240s</button>
+    <button onclick="setTime(300,this)">300s</button>
+    <button onclick="setTime(360,this)">360s</button>
+    <button onclick="setTime(420,this)">420s</button>
+    <button onclick="setTime(480,this)">480s</button>
+    <button onclick="setTime(540,this)">540s</button>
+    <button onclick="setTime(600,this)">600s</button>
     <button class="restart" onclick="newTest()">↻ Restart</button>
   </div>
 
   <div class="type-box" onclick="document.getElementById('hidden').focus()"><div id="words"></div></div>
-  <input id="hidden" style="opacity:0;position:absolute;pointer-events:none">
+  <input id="hidden" autocomplete="off" style="opacity:0;position:absolute;pointer-events:none">
 
   <div class="stats">
     <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
     <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
     <div class="stat"><b id="timer">60</b><span>TIME LEFT</span></div>
   </div>
-  <div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">120</b><span>TIME LEFT</span></div>
-  </div>
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">180</b><span>TIME LEFT</span></div>
-  </div>
 
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">240</b><span>TIME LEFT</span></div>
-  </div>
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">300</b><span>TIME LEFT</span></div>
-  </div>
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">60</b><span>TIME LEFT</span></div>
-  </div>
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">360</b><span>TIME LEFT</span></div>
-  </div>
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">420</b><span>TIME LEFT</span></div>
-  </div>
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">480</b><span>TIME LEFT</span></div>
-  </div>
-  <div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">540</b><span>TIME LEFT</span></div>
-  </div>
-
-<div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">600</b><span>TIME LEFT</span></div>
-  </div>
-
-  <div class="kb" id="kb">
-    <div class="krow"><div class="key c-pink" data-k="q">Q</div><div class="key c-ring" data-k="w">W</div><div class="key c-mid" data-k="e">E</div><div class="key c-index" data-k="r">R</div><div class="key c-index2" data-k="t">T</div><div class="key c-index2" data-k="y">Y</div><div class="key c-index" data-k="u">U</div><div class="key c-mid" data-k="i">I</div><div class="key c-ring" data-k="o">O</div><div class="key c-pink" data-k="p">P</div></div>
-    <div class="krow"><div class="key c-pink" data-k="a">A</div><div class="key c-ring" data-k="s">S</div><div class="key c-mid" data-k="d">D</div><div class="key c-index" data-k="f">F</div><div class="key c-index2" data-k="g">G</div><div class="key c-index2" data-k="h">H</div><div class="key c-index" data-k="j">J</div><div class="key c-mid" data-k="k">K</div><div class="key c-ring" data-k="l">L</div><div class="key c-pink" data-k=";">;</div></div>
-    <div class="krow"><div class="key c-pink" data-k="z">Z</div><div class="key c-ring" data-k="x">X</div><div class="key c-mid" data-k="c">C</div><div class="key c-index" data-k="v">V</div><div class="key c-index2" data-k="b">B</div><div class="key c-index2" data-k="n">N</div><div class="key c-index" data-k="m">M</div><div class="key c-mid" data-k=",">,</div><div class="key c-ring" data-k=".">.</div><div class="key c-pink" data-k="/">/</div></div>
-    <div class="krow"><div class="key c-thumb space" data-k=" ">SPACE</div></div>
-  </div>
+  <div class="kb" id="kb"></div>
   <p class="hint">Click on Words Box aur <b>Type Karna Shuru Karo</b> - Sahi = <b style="color:#00FF88">Green</b> | Galat = <b style="color:#FF4444">Red</b></p>
   <a href="index.html" class="back">Back To Home</a>
 </div>
 
-<div style="background:linear-gradient(90deg,#000 0%,#1a1a00 50%,#3a2f00 85%,#FFCC00 130%);border-top:3px solid #FFCC00;padding:22px 16px">
+<div class="footer">
 <div style="max-width:1200px;margin:0 auto">
 <h2 style="color:#FFCC00;margin-bottom:12px;font-size:24px;font-weight:900">About SuryaBuddy</h2>
 <p style="color:#fff;margin-bottom:8px;">SuryaBuddy ek <b style="color:#FFCC00">Technical Skill</b> wali website hai.</p>
@@ -165,49 +117,92 @@ body{background:#000;color:#fff}
 </div></div>
 
 <script>
-let wordsList=["the","be","to","of","and","a","in","that","have","I","it","for","not","on","with","he","as","you","do","at","this","but","his","by","from","they","we","say","her","she","or","an","will","my","one","all","would","there","their","what","so","up","out","if","about","who","get","which","go","me","when","make","can","like","time","no","just","him","know","take","people","into","year","your","good","some","could","them","see","other","than","then","now","look","only","come","its","over","think","also","back","after","use","two","how","our","work","first","well","way","even","new","want","because","any","these","give","day","most","us","is","was","are","has","had","will","but","time","right","late","real","home","know","come","child","off","write","set","never","much","general","however","could","however","school","study","learn","computer","typing","speed","practice","daily","english"];
-let totalTime=60,timeLeft=60,started=false,timerInt=null,idx=0,correct=0,totalTyped=0,correctChars=0;
-let chars=[];
+const lessons={
+en:[
+{name:"Lesson 1 Home Row",type:"letters",data:"asdfghjkl;"},
+{name:"Lesson 2 Top Row",type:"letters",data:"qwertyuiop"},
+{name:"Lesson 3 Bottom Row",type:"letters",data:"zxcvbnm,[STRIPPED]
+{name:"Lesson 4 All Letters",type:"letters",data:"abcdefghijklmnopqrstuvwxyz"},
+{name:"Lesson 5 Words",type:"words",data:["the",[STRIPPED]
+{name:"Lesson 6 Paragraph",type:"words",data:["typing",[STRIPPED]
+],
+hi:[
+{name:"पाठ 1 Home Row",type:"letters",data:"कखगघङचछजझञ"},
+{name:"पाठ 2 Top Row",type:"letters",data:"टठडढणतथदधन"},
+{name:"पाठ 3 Bottom Row",type:"letters",data:"पफबभमयरलवश"},
+{name:"पाठ 4 स्वर मात्रा",type:"letters",data:"अआइईउऊएऐओऔ"},
+{name:"पाठ 5 शब्द",type:"words",data:["भारत",[STRIPPED]
+{name:"पाठ 6 वाक्य",type:"words",data:["मेरा",[STRIPPED]
+]
+};
+let lang="en",lessonIndex=0,totalTime=60,timeLeft=60,started=false,timerInt=null,idx=0,correct=0,totalTyped=0,correctChars=0,chars=[];
+function makeLessonButtons(){
+  const row=document.getElementById('lessonRow');row.innerHTML='';
+  lessons[lang].forEach((l,i)=>{
+    const b=document.createElement('button');b.innerText=l.name;
+    if(i===lessonIndex)b.classList.add('active');
+    b.onclick=()=>{lessonIndex=i;makeLessonButtons();newTest();};
+    row.appendChild(b);
+  });makeKeyboard();
+}
+function makeKeyboard(){
+  const kb=document.getElementById('kb');
+  if(lang==="en"){
+    kb.innerHTML=`
+    <div class="krow">${"qwertyuiop".split('').map(c=>`<div class="key c-pink" data-k="${c}">${c.toUpperCase()}</div>`).join('')}</div>
+    <div class="krow">${"asdfghjkl;".split('').map(c=>`<div class="key c-index" data-k="${c}">${c.toUpperCase()}</div>`).join('')}</div>
+    <div class="krow">${"zxcvbnm,.".split('').map(c=>`<div class="key c-ring" data-k="${c}">${c.toUpperCase()}</div>`).join('')}</div>
+    <div class="krow"><div class="key c-thumb space" data-k=" ">SPACE</div></div>`;
+  }else{
+    kb.innerHTML=`
+    <div class="krow">${"टठडढणतथदधन".split('').map(c=>`<div class="key c-pink" data-k="${c}">${c}</div>`).join('')}</div>
+    <div class="krow">${"कखगघङचछजझञ".split('').map(c=>`<div class="key c-index" data-k="${c}">${c}</div>`).join('')}</div>
+    <div class="krow">${"पफबभमयरलवश".split('').map(c=>`<div class="key c-ring" data-k="${c}">${c}</div>`).join('')}</div>
+    <div class="krow"><div class="key c-thumb space" data-k=" ">SPACE</div></div>`;
+  }
+}
+function setLang(l,btn){lang=l;lessonIndex=0;document.querySelectorAll('.lang-row button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');makeLessonButtons();newTest();}
+function getText(){
+  const lesson=lessons[lang][lessonIndex];let arr=[];
+  if(lesson.type==="letters"){
+    for(let i=0;i<60;i++){let g="";for(let j=0;j<4;j++)g+=lesson.data[Math.floor(Math.random()*lesson.data.length)];arr.push(g);}
+  }else{
+    for(let i=0;i<50;i++)arr.push(lesson.data[Math.floor(Math.random()*lesson.data.length)]);
+  }
+  return arr.join(" ");
+}
 function newTest(){
-  clearInterval(timerInt); started=false; timeLeft=totalTime; idx=0; correct=0; totalTyped=0; correctChars=0;
+  clearInterval(timerInt);started=false;timeLeft=totalTime;idx=0;correct=0;totalTyped=0;correctChars=0;
   document.getElementById('timer').innerText=timeLeft;
-  document.getElementById('wpm').innerText='0'; document.getElementById('acc').innerText='100%';
-  let text=[]; for(let i=0;i<50;i++) text.push(wordsList[Math.floor(Math.random()*wordsList.length)]);
-  let w=document.getElementById('words'); w.innerHTML='';
-  chars=[];
-  text.join(' ').split('').forEach((ch,i)=>{ let s=document.createElement('span'); s.innerText=ch; if(i==0) s.classList.add('cur'); w.appendChild(s); chars.push(s); });
+  document.getElementById('wpm').innerText='0';document.getElementById('acc').innerText='100%';
+  const w=document.getElementById('words');w.innerHTML='';chars=[];
+  getText().split('').forEach((ch,i)=>{let s=document.createElement('span');s.innerText=ch;if(i===0)s.classList.add('cur');w.appendChild(s);chars.push(s);});
   document.getElementById('hidden').focus();
 }
-function setTime(t,btn){ totalTime=t; document.querySelectorAll('.top-row button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); newTest(); }
+function setTime(t,btn){totalTime=t;document.querySelectorAll('#timeRow button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');newTest();}
 function startTimer(){
-  if(started) return; started=true;
+  if(started)return;started=true;
   timerInt=setInterval(()=>{
-    timeLeft--; document.getElementById('timer').innerText=timeLeft;
-    let elapsed=(totalTime-timeLeft)/60; let wpm=elapsed>0?Math.round((correctChars/5)/elapsed):0;
+    timeLeft--;document.getElementById('timer').innerText=timeLeft;
+    let elapsed=(totalTime-timeLeft)/60;let wpm=elapsed>0?Math.round((correctChars/5)/elapsed):0;
     document.getElementById('wpm').innerText=wpm;
-    if(timeLeft<=0){ clearInterval(timerInt); alert('Time Over! WPM: '+wpm+' | Accuracy: '+document.getElementById('acc').innerText); }
+    if(timeLeft<=0){clearInterval(timerInt);alert('Time Over! WPM: '+wpm+' | Accuracy: '+document.getElementById('acc').innerText);}
   },1000);
 }
 document.getElementById('hidden').addEventListener('keydown',e=>{
-  if(e.key==='Backspace'){ if(idx>0){ idx--; chars[idx].className=''; chars[idx].classList.add('cur'); if(idx+1<chars.length) chars[idx+1].classList.remove('cur'); } return; }
-  if(e.key.length!==1) return;
+  if(e.key==='Backspace'){if(idx>0){idx--;chars[idx].className='cur';if(chars[idx+1])chars[idx+1].classList.remove('cur');}return;}
+  if(e.key.length!==1||idx>=chars.length)return;
   startTimer();
-  let expected=chars[idx].innerText;
-  totalTyped++;
-  if(e.key===expected){ chars[idx].className='ok'; correct++; correctChars++; }
-  else{ chars[idx].className='bad'; }
-  if(expected===' ' && e.key===expected) chars[idx].classList.add('space');
-  chars[idx].classList.remove('cur'); idx++;
-  if(idx<chars.length) chars[idx].classList.add('cur');
-  let acc=totalTyped?Math.round((correct/totalTyped)*100):100;
-  document.getElementById('acc').innerText=acc+'%';
-  // keyboard highlight
+  let expected=chars[idx].innerText;totalTyped++;
+  if(e.key===expected){chars[idx].className='ok';correct++;correctChars++;}else{chars[idx].className='bad';}
+  idx++;if(idx<chars.length)chars[idx].classList.add('cur');
+  document.getElementById('acc').innerText=Math.round((correct/totalTyped)*100)+'%';
   document.querySelectorAll('.key').forEach(k=>k.classList.remove('active'));
-  let k=document.querySelector('[data-k="'+e.key.toLowerCase()+'"]'); if(k) k.classList.add('active');
-  if(idx>=chars.length) newTest();
+  let k=document.querySelector('[data-k="'+e.key.toLowerCase()+'"]');if(k)k.classList.add('active');
+  if(idx>=chars.length)newTest();
 });
 document.addEventListener('click',()=>document.getElementById('hidden').focus());
-newTest();
+makeLessonButtons();newTest();
 </script>
 </body>
 </html>

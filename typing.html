@@ -6,24 +6,19 @@
 <title>English Hindi Typing - STUDY HELPLINE</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
-/* POORI WEBSITE KE PEECHE CAR WALI PHOTO */
-body{background:url('banner.jpg') center/cover no-repeat fixed;color:#fff;position:relative;min-height:100vh}
-body::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:0}
+body{background:#000 url('banner.jpg') center/cover no-repeat fixed;color:#fff;position:relative;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:0}
 body>*{position:relative;z-index:2}
-
-.header{background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(26,26,0,.92) 50%,rgba(58,47,0,.92) 85%,rgba(255,204,0,.92) 130%);color:#fff;padding:14px 14px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #FFCC00}
+.header{background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(26,26,0,.92),rgba(58,47,0,.92),rgba(255,204,0,.92));padding:14px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #FFCC00}
 .h-left{display:flex;gap:12px;align-items:center}
-.photo{width:58px;height:58px;background:#ddd;border-radius:50%;flex-shrink:0;display:grid;place-items:center;overflow:hidden;border:3px solid #FFCC00}
+.photo{width:58px;height:58px;border-radius:50%;overflow:hidden;border:3px solid #FFCC00;background:#ddd}
 .photo img{width:100%;height:100%;object-fit:cover}
-.photo svg{width:36px;height:36px;fill:#888}
-.h-left h1{font-size:24px;line-height:1.1;font-weight:900}.h-left h1 span{background:linear-gradient(90deg,#FFCC00,#FFE95A,#FFAA00);-webkit-background-clip:text;-webkit-text-fill-color:transparent;color:#FFCC00}
-.h-left p{font-size:11px;margin-top:4px;letter-spacing:1.5px;text-transform:uppercase;opacity:.95}
+.h-left h1{font-size:24px;font-weight:900}
+.h-left h1 span{color:#FFCC00}
+.h-left p{font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
 .social-row{display:flex;gap:8px}
-.social-row a{width:38px;height:38px;background:#fff;border-radius:50%;display:grid;place-items:center;border:2px solid #FFCC00}
-.social-row a svg{width:22px;height:22px;display:block}
-
-/* MAIN AB TRANSPARENT HAI, CAR PHOTO PEECHE DIKHEGI */
-.main{background:transparent;position:relative;min-height:520px;padding:16px 12px 18px}
+.social-row a{width:38px;height:38px;background:#fff;border-radius:50%;display:grid;place-items:center;border:2px solid #FFCC00;text-decoration:none;color:#000;font-weight:900}
+.main{padding:16px 12px 18px}
 .top-row{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .top-row button{border:2px solid #FFCC00;background:rgba(0,0,0,.75);color:#fff;padding:9px 16px;border-radius:20px;font-weight:800;cursor:pointer}
 .top-row button.active{background:#FFCC00;color:#000}
@@ -31,7 +26,7 @@ body>*{position:relative;z-index:2}
 .lang-row button{font-size:16px;padding:11px 28px}
 .lesson-row button{font-size:13px;padding:8px 13px}
 .type-box{background:rgba(0,0,0,.68);border:2px solid #FFCC00;border-radius:14px;padding:16px;max-width:900px;margin:0 auto;min-height:130px}
-#words{font-size:21px;line-height:1.8;letter-spacing:.5px;word-spacing:6px;color:#ccc}
+#words{font-size:21px;line-height:1.8;word-spacing:6px;color:#ccc}
 #words span{padding:1px 2px;border-radius:3px}
 #words span.cur{background:#FFCC00;color:#000}
 #words span.ok{color:#00FF88}
@@ -39,170 +34,251 @@ body>*{position:relative;z-index:2}
 .stats{display:flex;gap:10px;justify-content:center;max-width:900px;margin:14px auto 0}
 .stat{flex:1;background:rgba(0,0,0,.82);border:2px solid #FFCC00;border-radius:12px;text-align:center;padding:10px 4px}
 .stat b{font-size:22px;color:#FFCC00;display:block}
-.stat span{font-size:11px;color:#ccc;letter-spacing:1px}
+.stat span{font-size:11px;color:#ccc}
 .kb{max-width:900px;margin:14px auto 0;background:rgba(0,0,0,.72);border:2px solid #FFCC00;border-radius:14px;padding:10px}
 .krow{display:flex;gap:5px;justify-content:center;margin-bottom:5px}
-.key{flex:1;height:46px;border-radius:8px;display:grid;place-items:center;font-weight:900;font-size:14px;color:#000;border:2px solid rgba(255,255,255,.3);min-width:0}
-.key.active{transform:scale(1.15);outline:3px solid #fff;z-index:2}
-.c-pink{background:#FF6B9D}.c-ring{background:#FFA94D}.c-mid{background:#FFD43B}.c-index{background:#69DB7C}.c-index2{background:#38D9A9}.c-thumb{background:#FFCC00}
-.space{flex:4}
+.key{flex:1;height:46px;border-radius:8px;display:grid;place-items:center;font-weight:900;font-size:14px;color:#000;background:#FFD43B;min-width:0}
+.key.active{transform:scale(1.15);outline:3px solid #fff;background:#FFCC00}
+.space{flex:4;background:#FFCC00}
 .hint{text-align:center;font-size:12px;color:#ddd;margin-top:10px}
-.hint b{color:#FFCC00}
 .back{display:block;max-width:300px;margin:16px auto 0;text-align:center;background:#FFCC00;color:#000;padding:13px;border-radius:30px;font-weight:800;text-decoration:none}
-.footer{background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(26,26,0,.92) 50%,rgba(58,47,0,.92) 85%,rgba(255,204,0,.92) 130%);border-top:3px solid #FFCC00;padding:22px 16px}
-@media(max-width:600px){
-.header{padding:10px;flex-wrap:wrap}.h-left h1{font-size:18px}.h-left p{font-size:9px}.photo{width:48px;height:48px}.social-row a{width:32px;height:32px}.social-row a svg{width:18px;height:18px}
-#words{font-size:18px;word-spacing:4px}.key{height:38px;font-size:11px}.stat b{font-size:18px}
-}
+.footer{background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(26,26,0,.92),rgba(58,47,0,.92),rgba(255,204,0,.92));border-top:3px solid #FFCC00;padding:22px 16px}
+@media(max-width:600px){.header{flex-wrap:wrap}.h-left h1{font-size:18px}.photo{width:48px;height:48px}#words{font-size:18px}.key{height:38px;font-size:11px}}
 </style>
-<link rel="icon" type="image/jpeg" href="photo.jpg">
+<link rel="icon" href="photo.jpg">
 </head>
 <body>
 
 <div class="header">
-  <div class="h-left">
-    <div class="photo"><img src="photo.jpg" onerror="this.style.display='none'"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6z"/></svg></div>
-    <div><h1><b>HI I AM <span>SURYA</span></b></h1><p>Founder of studyhelpline</p></div>
-  </div>
-  <div class="social-row">
-    <a href="https://www.youtube.com/@studyhelpline1999" target="_blank"><svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23 12s0-3.85-.5-5.7a2.9 2.9 0 0 0-2-2C18.6 3.75 12 3.75 12 3.75s-6.6 0-8.5.55a2.9 2.9 0 0 0-2 2C1 8.15 1 12 1 12s0 3.85.5 5.7a2.9 2.9 0 0 0 2 2c1.9.55 8.5.55 8.5.55s6.6 0 8.5-.55a2.9 2.9 0 0 0 2-2c.5-1.85.5-5.7.5-5.7zM9.8 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
-    <a href="https://instagram.com/studyhelpline1999" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="#E1306C" stroke="none"/></svg></a>
-    <a href="https://whatsapp.com/channel/0029VbDstCEB4hdNAkt9ES1f" target="_blank"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.9 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z"/></svg></a>
-    <a href="https://suryabuddy.in" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></a>
-  </div>
+<div class="h-left">
+<div class="photo"><img src="photo.jpg" onerror="this.style.display='none'"></div>
+<div><h1>HI I AM <span>SURYA</span></h1><p>Founder of studyhelpline</p></div>
+</div>
+<div class="social-row">
+<a href="https://www.youtube.com/@studyhelpline1999" target="_blank">Y</a>
+<a href="https://instagram.com/studyhelpline1999" target="_blank">I</a>
+<a href="https://whatsapp.com/channel/0029VbDstCEB4hdNAkt9ES1f" target="_blank">W</a>
+<a href="https://suryabuddy.in" target="_blank">S</a>
+</div>
 </div>
 
 <div class="main">
-  <div class="top-row lang-row">
-    <button onclick="setLang('en',this)" class="active">English Typing</button>
-    <button onclick="setLang('hi',this)">हिंदी Typing</button>
-  </div>
-  <div class="top-row lesson-row" id="lessonRow"></div>
-  <div class="top-row" id="timeRow">
-    <button onclick="setTime(60,this)" class="active">60s</button>
-    <button onclick="setTime(120,this)">120s</button>
-    <button onclick="setTime(180,this)">180s</button>
-    <button onclick="setTime(240,this)">240s</button>
-    <button onclick="setTime(300,this)">300s</button>
-    <button onclick="setTime(360,this)">360s</button>
-    <button onclick="setTime(420,this)">420s</button>
-    <button onclick="setTime(480,this)">480s</button>
-    <button onclick="setTime(540,this)">540s</button>
-    <button onclick="setTime(600,this)">600s</button>
-    <button class="restart" onclick="newTest()">↻ Restart</button>
-  </div>
+<div class="top-row lang-row">
+<button onclick="setLang('en',this)" class="active">English Typing</button>
+<button onclick="setLang('hi',this)">Hindi Typing</button>
+</div>
 
-  <div class="type-box" onclick="document.getElementById('hidden').focus()"><div id="words"></div></div>
-  <input id="hidden" autocomplete="off" style="opacity:0;position:absolute;pointer-events:none">
+<div class="top-row lesson-row" id="lessonRow"></div>
 
-  <div class="stats">
-    <div class="stat"><b id="wpm">0</b><span>WPM</span></div>
-    <div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
-    <div class="stat"><b id="timer">60</b><span>TIME LEFT</span></div>
-  </div>
+<div class="top-row" id="timeRow">
+<button onclick="setTime(60,this)" class="active">60s</button>
+<button onclick="setTime(120,this)">120s</button>
+<button onclick="setTime(180,this)">180s</button>
+<button onclick="setTime(240,this)">240s</button>
+<button onclick="setTime(300,this)">300s</button>
+<button onclick="setTime(360,this)">360s</button>
+<button onclick="setTime(420,this)">420s</button>
+<button onclick="setTime(480,this)">480s</button>
+<button onclick="setTime(540,this)">540s</button>
+<button onclick="setTime(600,this)">600s</button>
+<button class="restart" onclick="newTest()">Restart</button>
+</div>
 
-  <div class="kb" id="kb"></div>
-  <p class="hint">Click on Words Box aur <b>Type Karna Shuru Karo</b> - Sahi = <b style="color:#00FF88">Green</b> | Galat = <b style="color:#FF4444">Red</b></p>
-  <a href="index.html" class="back">Back To Home</a>
+<div class="type-box" onclick="document.getElementById('hidden').focus()"><div id="words"></div></div>
+<input id="hidden" autocomplete="off" style="opacity:0;position:absolute;pointer-events:none">
+
+<div class="stats">
+<div class="stat"><b id="wpm">0</b><span>WPM</span></div>
+<div class="stat"><b id="acc">100%</b><span>ACCURACY</span></div>
+<div class="stat"><b id="timer">60</b><span>TIME LEFT</span></div>
+</div>
+
+<div class="kb" id="kb"></div>
+<p class="hint">Words Box par click karke type karo | Sahi = Green | Galat = Red</p>
+<a href="index.html" class="back">Back To Home</a>
 </div>
 
 <div class="footer">
-<div style="max-width:1200px;margin:0 auto">
-<h2 style="color:#FFCC00;margin-bottom:12px;font-size:24px;font-weight:900">About SuryaBuddy</h2>
-<p style="color:#fff;margin-bottom:8px;">SuryaBuddy ek <b style="color:#FFCC00">Technical Skill</b> wali website hai.</p>
-<p style="color:#fff;margin-bottom:8px;">Yahan hum <b style="color:#FFCC00">Free YouTube Courses</b> dete hain.</p>
-<p style="color:#000;font-weight:800;background:#FFCC00;display:inline-block;padding:6px 12px;border-radius:8px;">Pehle Demo dekhen, uske baad hi kuch purchase karen.</p>
-<p style="color:#FFCC00;font-weight:800;margin-top:10px;"><b>Study Helpline & Team(BITTU) typing master</b></p>
-<div style="border-top:1px solid #444;padding-top:14px;text-align:center;margin-top:14px"><a href="privacy.html" style="color:#fff;margin:10px;">Privacy</a>|<a href="terms.html" style="color:#fff;margin:10px;">Terms</a>|<a href="refund.html" style="color:#fff;margin:10px;">Refund</a><p style="margin-top:10px;font-size:12px;color:#ccc;">© 2026 SuryaBuddy</p></div>
-</div></div>
+<h2 style="color:#FFCC00">About SuryaBuddy</h2>
+<p style="color:#fff;margin:8px 0">SuryaBuddy ek Technical Skill wali website hai.</p>
+<p style="color:#FFCC00;font-weight:800">Study Helpline and Team BITTU typing master</p>
+<p style="color:#ccc;font-size:12px;margin-top:10px">2026 SuryaBuddy</p>
+</div>
 
 <script>
-const lessons={
-en:[
-{name:"Lesson 1 Home Row",type:"letters",data:"asdfghjkl;"},
-{name:"Lesson 2 Top Row",type:"letters",data:"qwertyuiop"},
-{name:"Lesson 3 Bottom Row",type:"letters",data:"zxcvbnm,[STRIPPED]
-{name:"Lesson 4 All Letters",type:"letters",data:"abcdefghijklmnopqrstuvwxyz"},
-{name:"Lesson 5 Words",type:"words",data:["the",[STRIPPED]
-{name:"Lesson 6 Paragraph",type:"words",data:["typing",[STRIPPED]
-],
-hi:[
-{name:"पाठ 1 Home Row",type:"letters",data:"कखगघङचछजझञ"},
-{name:"पाठ 2 Top Row",type:"letters",data:"टठडढणतथदधन"},
-{name:"पाठ 3 Bottom Row",type:"letters",data:"पफबभमयरलवश"},
-{name:"पाठ 4 स्वर मात्रा",type:"letters",data:"अआइईउऊएऐओऔ"},
-{name:"पाठ 5 शब्द",type:"words",data:["भारत",[STRIPPED]
-{name:"पाठ 6 वाक्य",type:"words",data:["मेरा",[STRIPPED]
-]
-};
-let lang="en",lessonIndex=0,totalTime=60,timeLeft=60,started=false,timerInt=null,idx=0,correct=0,totalTyped=0,correctChars=0,chars=[];
+var lessonsEn = [
+"asdfghjkl",
+"qwertyuiop",
+"zxcvbnm",
+"abcdefghijklmnopqrstuvwxyz",
+"the and you that was for are with his they this have from one had word but not what all were we when your can said there use each which she how their will other about out many then them these so some her would make like him into time has look two more write go see number no way could people my than first water been call who its now find long down day did get come made may part",
+"typing speed practice daily computer keyboard english hindi study learn exam government job office work success hard focus result time"
+];
+var lessonsHi = [
+"कखगघचछजझ",
+"टठडढतथदधन",
+"पफबभमयरलवश",
+"अआइईउऊएऐओऔ",
+"भारत देश मेरा नाम राम स्कूल किताब पानी घर काम समय दिन रात सुबह शाम दोस्त परिवार शिक्षा परीक्षा नौकरी सफलता मेहनत अभ्यास",
+"मेरा भारत महान है हम सब मिलकर काम करते हैं पढ़ाई से सफलता मिलती है रोज अभ्यास करो समय का ध्यान रखो"
+];
+var namesEn = ["Lesson 1 Home Row","Lesson 2 Top Row","Lesson 3 Bottom Row","Lesson 4 All Letters","Lesson 5 Words","Lesson 6 Paragraph"];
+var namesHi = ["Path 1 Home Row","Path 2 Top Row","Path 3 Bottom Row","Path 4 Swar","Path 5 Shabd","Path 6 Vakya"];
+
+var lang = "en";
+var lessonIndex = 0;
+var totalTime = 60;
+var timeLeft = 60;
+var started = false;
+var timerInt = null;
+var idx = 0;
+var correct = 0;
+var totalTyped = 0;
+var correctChars = 0;
+var chars = [];
+
+function currentLessons(){ return lang === "en" ? lessonsEn : lessonsHi; }
+function currentNames(){ return lang === "en" ? namesEn : namesHi; }
+
 function makeLessonButtons(){
-  const row=document.getElementById('lessonRow');row.innerHTML='';
-  lessons[lang].forEach((l,i)=>{
-    const b=document.createElement('button');b.innerText=l.name;
-    if(i===lessonIndex)b.classList.add('active');
-    b.onclick=()=>{lessonIndex=i;makeLessonButtons();newTest();};
-    row.appendChild(b);
-  });makeKeyboard();
-}
-function makeKeyboard(){
-  const kb=document.getElementById('kb');
-  if(lang==="en"){
-    kb.innerHTML=`
-    <div class="krow">${"qwertyuiop".split('').map(c=>`<div class="key c-pink" data-k="${c}">${c.toUpperCase()}</div>`).join('')}</div>
-    <div class="krow">${"asdfghjkl;".split('').map(c=>`<div class="key c-index" data-k="${c}">${c.toUpperCase()}</div>`).join('')}</div>
-    <div class="krow">${"zxcvbnm,.".split('').map(c=>`<div class="key c-ring" data-k="${c}">${c.toUpperCase()}</div>`).join('')}</div>
-    <div class="krow"><div class="key c-thumb space" data-k=" ">SPACE</div></div>`;
-  }else{
-    kb.innerHTML=`
-    <div class="krow">${"टठडढणतथदधन".split('').map(c=>`<div class="key c-pink" data-k="${c}">${c}</div>`).join('')}</div>
-    <div class="krow">${"कखगघङचछजझञ".split('').map(c=>`<div class="key c-index" data-k="${c}">${c}</div>`).join('')}</div>
-    <div class="krow">${"पफबभमयरलवश".split('').map(c=>`<div class="key c-ring" data-k="${c}">${c}</div>`).join('')}</div>
-    <div class="krow"><div class="key c-thumb space" data-k=" ">SPACE</div></div>`;
+  var row = document.getElementById("lessonRow");
+  row.innerHTML = "";
+  var names = currentNames();
+  for(var i=0;i<names.length;i++){
+    (function(i){
+      var b = document.createElement("button");
+      b.innerText = names[i];
+      if(i === lessonIndex) b.className = "active";
+      b.onclick = function(){ lessonIndex = i; makeLessonButtons(); newTest(); };
+      row.appendChild(b);
+    })(i);
   }
+  makeKeyboard();
 }
-function setLang(l,btn){lang=l;lessonIndex=0;document.querySelectorAll('.lang-row button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');makeLessonButtons();newTest();}
+
+function makeKeyboard(){
+  var kb = document.getElementById("kb");
+  var rows = lang === "en" ? ["qwertyuiop","asdfghjkl","zxcvbnm"] : ["टठडढतथदधन","कखगघचछजझ","पफबभमयरलवश"];
+  var html = "";
+  for(var r=0;r<rows.length;r++){
+    html += '<div class="krow">';
+    for(var c=0;c<rows[r].length;c++){
+      var ch = rows[r][c];
+      html += '<div class="key" data-k="' + ch + '">' + ch.toUpperCase() + '</div>';
+    }
+    html += '</div>';
+  }
+  html += '<div class="krow"><div class="key space" data-k=" ">SPACE</div></div>';
+  kb.innerHTML = html;
+}
+
+function setLang(l,btn){
+  lang = l;
+  lessonIndex = 0;
+  var btns = document.querySelectorAll(".lang-row button");
+  for(var i=0;i<btns.length;i++) btns[i].classList.remove("active");
+  btn.classList.add("active");
+  makeLessonButtons();
+  newTest();
+}
+
 function getText(){
-  const lesson=lessons[lang][lessonIndex];let arr=[];
-  if(lesson.type==="letters"){
-    for(let i=0;i<60;i++){let g="";for(let j=0;j<4;j++)g+=lesson.data[Math.floor(Math.random()*lesson.data.length)];arr.push(g);}
+  var data = currentLessons()[lessonIndex];
+  var arr = [];
+  if(lessonIndex < 4){
+    for(var i=0;i<60;i++){
+      var g = "";
+      for(var j=0;j<4;j++) g += data[Math.floor(Math.random() * data.length)];
+      arr.push(g);
+    }
   }else{
-    for(let i=0;i<50;i++)arr.push(lesson.data[Math.floor(Math.random()*lesson.data.length)]);
+    var words = data.split(" ");
+    for(var i=0;i<50;i++) arr.push(words[Math.floor(Math.random() * words.length)]);
   }
   return arr.join(" ");
 }
+
 function newTest(){
-  clearInterval(timerInt);started=false;timeLeft=totalTime;idx=0;correct=0;totalTyped=0;correctChars=0;
-  document.getElementById('timer').innerText=timeLeft;
-  document.getElementById('wpm').innerText='0';document.getElementById('acc').innerText='100%';
-  const w=document.getElementById('words');w.innerHTML='';chars=[];
-  getText().split('').forEach((ch,i)=>{let s=document.createElement('span');s.innerText=ch;if(i===0)s.classList.add('cur');w.appendChild(s);chars.push(s);});
-  document.getElementById('hidden').focus();
+  clearInterval(timerInt);
+  started = false;
+  timeLeft = totalTime;
+  idx = 0; correct = 0; totalTyped = 0; correctChars = 0;
+  document.getElementById("timer").innerText = timeLeft;
+  document.getElementById("wpm").innerText = "0";
+  document.getElementById("acc").innerText = "100%";
+  var w = document.getElementById("words");
+  w.innerHTML = "";
+  chars = [];
+  var text = getText();
+  for(var i=0;i<text.length;i++){
+    var s = document.createElement("span");
+    s.innerText = text[i];
+    if(i === 0) s.className = "cur";
+    w.appendChild(s);
+    chars.push(s);
+  }
 }
-function setTime(t,btn){totalTime=t;document.querySelectorAll('#timeRow button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');newTest();}
+
+function setTime(t,btn){
+  totalTime = t;
+  var btns = document.querySelectorAll("#timeRow button");
+  for(var i=0;i<btns.length;i++) btns[i].classList.remove("active");
+  btn.classList.add("active");
+  newTest();
+}
+
 function startTimer(){
-  if(started)return;started=true;
-  timerInt=setInterval(()=>{
-    timeLeft--;document.getElementById('timer').innerText=timeLeft;
-    let elapsed=(totalTime-timeLeft)/60;let wpm=elapsed>0?Math.round((correctChars/5)/elapsed):0;
-    document.getElementById('wpm').innerText=wpm;
-    if(timeLeft<=0){clearInterval(timerInt);alert('Time Over! WPM: '+wpm+' | Accuracy: '+document.getElementById('acc').innerText);}
+  if(started) return;
+  started = true;
+  timerInt = setInterval(function(){
+    timeLeft--;
+    document.getElementById("timer").innerText = timeLeft;
+    var elapsed = (totalTime - timeLeft) / 60;
+    var wpm = elapsed > 0 ? Math.round((correctChars / 5) / elapsed) : 0;
+    document.getElementById("wpm").innerText = wpm;
+    if(timeLeft <= 0){
+      clearInterval(timerInt);
+      alert("Time Over WPM " + wpm);
+    }
   },1000);
 }
-document.getElementById('hidden').addEventListener('keydown',e=>{
-  if(e.key==='Backspace'){if(idx>0){idx--;chars[idx].className='cur';if(chars[idx+1])chars[idx+1].classList.remove('cur');}return;}
-  if(e.key.length!==1||idx>=chars.length)return;
+
+document.getElementById("hidden").addEventListener("keydown",function(e){
+  if(e.key === "Backspace"){
+    if(idx > 0){
+      idx--;
+      chars[idx].className = "cur";
+      if(chars[idx+1]) chars[idx+1].classList.remove("cur");
+    }
+    return;
+  }
+  if(e.key.length !== 1) return;
+  if(idx >= chars.length) return;
   startTimer();
-  let expected=chars[idx].innerText;totalTyped++;
-  if(e.key===expected){chars[idx].className='ok';correct++;correctChars++;}else{chars[idx].className='bad';}
-  idx++;if(idx<chars.length)chars[idx].classList.add('cur');
-  document.getElementById('acc').innerText=Math.round((correct/totalTyped)*100)+'%';
-  document.querySelectorAll('.key').forEach(k=>k.classList.remove('active'));
-  let k=document.querySelector('[data-k="'+e.key.toLowerCase()+'"]');if(k)k.classList.add('active');
-  if(idx>=chars.length)newTest();
+  var expected = chars[idx].innerText;
+  totalTyped++;
+  if(e.key === expected){
+    chars[idx].className = "ok";
+    correct++; correctChars++;
+  }else{
+    chars[idx].className = "bad";
+  }
+  idx++;
+  if(idx < chars.length) chars[idx].className = "cur";
+  document.getElementById("acc").innerText = Math.round((correct / totalTyped) * 100) + "%";
+  var keys = document.querySelectorAll(".key");
+  for(var i=0;i<keys.length;i++) keys[i].classList.remove("active");
+  var k = document.querySelector('[data-k="' + e.key.toLowerCase() + '"]');
+  if(k) k.classList.add("active");
+  if(idx >= chars.length) newTest();
 });
-document.addEventListener('click',()=>document.getElementById('hidden').focus());
-makeLessonButtons();newTest();
+
+document.addEventListener("click",function(){
+  document.getElementById("hidden").focus();
+});
+
+makeLessonButtons();
+newTest();
 </script>
 </body>
 </html>
